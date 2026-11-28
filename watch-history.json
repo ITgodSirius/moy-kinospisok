@@ -1074,6 +1074,12 @@
       "kind": "watching",
       "value": true,
       "markedAt": "2026-11-27T15:22:09.648Z"
+    },
+    {
+      "card": "tmdb-tv-234590-s1",
+      "kind": "watching",
+      "value": true,
+      "markedAt": "2026-11-28T21:16:52.939Z"
     }
   ],
   "removed": [
