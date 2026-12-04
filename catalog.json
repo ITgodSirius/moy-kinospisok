@@ -842,7 +842,7 @@
       "assets/tmdb-movie-1397972-still-1.jpg",
       "assets/tmdb-movie-1397972-still-2.jpg"
     ],
-    "releaseDate": null,
+    "releaseDate": "2027-04-09",
     "rating": null,
     "ratingSource": null,
     "status": "waiting",
@@ -850,7 +850,7 @@
     "sources": {
       "tmdb": "https://www.themoviedb.org/movie/1397972?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt34900169/",
-      "release": "https://www.youtube.com/watch?v=sjLK-uc_axg",
+      "release": "https://www.imax.com/movie/panic-carefully",
       "poster": "https://live.metahub.space/poster/medium/tt34900169/img",
       "gallery": [
         "https://i.ytimg.com/vi/sjLK-uc_axg/sd1.jpg",
