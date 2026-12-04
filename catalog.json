@@ -1,5 +1,1220 @@
 [
   {
+    "id": "tmdb-movie-1280115",
+    "title": "Путь мальчика-воина",
+    "type": "movie",
+    "genres": [
+      "Боевик",
+      "Приключения",
+      "Комедия"
+    ],
+    "studios": [],
+    "description": "Неуверенный в себе школьник проводит лето с дядей, который помогает ему набраться сил и научиться постоять за себя.",
+    "poster": "assets/tmdb-movie-1280115-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1280115-still-1.jpg",
+      "assets/tmdb-movie-1280115-still-2.jpg"
+    ],
+    "releaseDate": "2026-11-25",
+    "rating": null,
+    "ratingSource": null,
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=R1ECMLrwDYQ",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1280115?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt32213169/",
+      "release": "https://www.imdb.com/title/tt32213169/releaseinfo/",
+      "poster": "https://images.metahub.space/poster/medium/tt32213169/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/R1ECMLrwDYQ/sd1.jpg",
+        "https://i.ytimg.com/vi/R1ECMLrwDYQ/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Apple TV"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T23:45:40.218Z"
+  },
+  {
+    "id": "tmdb-movie-1215185",
+    "title": "Агент под прикрытием",
+    "type": "movie",
+    "genres": [
+      "Биография",
+      "Криминал",
+      "Драма"
+    ],
+    "studios": [],
+    "description": "Полицейская под вымышленным именем внедряется в баскскую организацию ЭТА и годами живёт под прикрытием.",
+    "poster": "assets/tmdb-movie-1215185-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1215185-still-1.jpg",
+      "assets/tmdb-movie-1215185-still-2.jpg"
+    ],
+    "releaseDate": "2024-10-11",
+    "rating": 7.1,
+    "ratingSource": "IMDb",
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=PQ1W4xNxSMU",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1215185?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt29270150/",
+      "release": "https://tv.apple.com/ru/movie/агент-под-прикрытием/umc.cmc.vy0ms6p3iglf3qc3g6xaxqdu",
+      "poster": "https://images.metahub.space/poster/medium/tt29270150/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/PQ1W4xNxSMU/sd1.jpg",
+        "https://i.ytimg.com/vi/PQ1W4xNxSMU/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Palace Films"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T23:45:40.186Z"
+  },
+  {
+    "id": "tmdb-tv-71790-s1",
+    "title": "Спецназ города ангелов",
+    "type": "series",
+    "genres": [
+      "Боевик",
+      "Приключения",
+      "Криминал"
+    ],
+    "studios": [],
+    "description": "Сержант Хондо возглавляет отряд спецназа Лос-Анджелеса и пытается сохранить доверие района, в котором вырос.",
+    "poster": "assets/tmdb-tv-71790-s1-poster.jpg",
+    "gallery": [
+      "assets/tmdb-tv-71790-s1-still-1.jpg",
+      "assets/tmdb-tv-71790-s1-still-2.jpg"
+    ],
+    "releaseDate": "2017-11-02",
+    "rating": 7.2,
+    "ratingSource": "IMDb сериала",
+    "status": "backlog",
+    "trailer": "https://www.youtube.com/watch?v=Zopy34r5lTY",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/tv/71790/season/1?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt6111130/",
+      "release": "https://www.imdb.com/title/tt6111130/releaseinfo/",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/213/534003.jpg",
+      "gallery": [
+        "https://i.ytimg.com/vi/Zopy34r5lTY/sd1.jpg",
+        "https://i.ytimg.com/vi/Zopy34r5lTY/sd2.jpg"
+      ],
+      "seasons": "https://www.themoviedb.org/tv/71790/seasons"
+    },
+    "platforms": [
+      "CBS"
+    ],
+    "origin": "foreign",
+    "season": 1,
+    "seasons": [
+      {
+        "number": 1,
+        "releaseDate": "2017-11-02",
+        "episodes": [
+          {
+            "number": 1,
+            "date": "2017-11-02",
+            "title": "Pilot"
+          },
+          {
+            "number": 2,
+            "date": "2017-11-09",
+            "title": "Cuchillo"
+          },
+          {
+            "number": 3,
+            "date": "2017-11-16",
+            "title": "Pamilya"
+          },
+          {
+            "number": 4,
+            "date": "2017-11-23",
+            "title": "Radical"
+          },
+          {
+            "number": 5,
+            "date": "2017-11-30",
+            "title": "Imposters"
+          },
+          {
+            "number": 6,
+            "date": "2017-12-07",
+            "title": "Octane"
+          },
+          {
+            "number": 7,
+            "date": "2017-12-14",
+            "title": "Homecoming"
+          },
+          {
+            "number": 8,
+            "date": "2017-12-21",
+            "title": "Miracle"
+          },
+          {
+            "number": 9,
+            "date": "2018-01-04",
+            "title": "Blindspots"
+          },
+          {
+            "number": 10,
+            "date": "2018-01-11",
+            "title": "Seizure"
+          },
+          {
+            "number": 11,
+            "date": "2018-01-18",
+            "title": "K-town"
+          },
+          {
+            "number": 12,
+            "date": "2018-02-01",
+            "title": "Contamination"
+          },
+          {
+            "number": 13,
+            "date": "2018-03-01",
+            "title": "Fences"
+          },
+          {
+            "number": 14,
+            "date": "2018-03-08",
+            "title": "Ghosts"
+          },
+          {
+            "number": 15,
+            "date": "2018-03-29",
+            "title": "Crews"
+          },
+          {
+            "number": 16,
+            "date": "2018-04-05",
+            "title": "Payback"
+          },
+          {
+            "number": 17,
+            "date": "2018-04-12",
+            "title": "Armory"
+          },
+          {
+            "number": 18,
+            "date": "2018-04-19",
+            "title": "Patrol"
+          },
+          {
+            "number": 19,
+            "date": "2018-04-26",
+            "title": "Source"
+          },
+          {
+            "number": 20,
+            "date": "2018-05-03",
+            "title": "Vendetta"
+          },
+          {
+            "number": 21,
+            "date": "2018-05-10",
+            "title": "Hunted"
+          },
+          {
+            "number": 22,
+            "date": "2018-05-17",
+            "title": "Hoax"
+          }
+        ]
+      }
+    ],
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T23:45:40.154Z"
+  },
+  {
+    "id": "tmdb-movie-1076487",
+    "title": "Уцелевший",
+    "type": "movie",
+    "genres": [
+      "Боевик",
+      "Драма",
+      "War"
+    ],
+    "studios": [],
+    "description": "После крушения вертолёта в Афганистане сержант спасает девочку и пытается вывести её в безопасное место.",
+    "poster": "assets/tmdb-movie-1076487-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1076487-still-1.jpg",
+      "assets/tmdb-movie-1076487-still-2.jpg"
+    ],
+    "releaseDate": "2023-11-16",
+    "rating": 5.5,
+    "ratingSource": "IMDb",
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=63rL3f2zl8Q",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1076487?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt16527824/",
+      "release": "https://www.kinopoisk.ru/film/4786340/dates/",
+      "poster": "https://images.metahub.space/poster/medium/tt16527824/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/63rL3f2zl8Q/sd1.jpg",
+        "https://i.ytimg.com/vi/63rL3f2zl8Q/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Well Go USA Entertainment"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T23:45:40.123Z"
+  },
+  {
+    "id": "tmdb-movie-911916",
+    "title": "Человек-паук: За пределами Вселенной",
+    "type": "movie",
+    "genres": [
+      "Animation",
+      "Боевик",
+      "Приключения"
+    ],
+    "studios": [],
+    "description": "Майлз Моралес пытается вернуться домой и спасти близких, пока конфликт между Человеками-пауками продолжается.",
+    "poster": "assets/tmdb-movie-911916-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-911916-still-1.jpg",
+      "assets/tmdb-movie-911916-still-2.jpg"
+    ],
+    "releaseDate": "2027-06-18",
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=ngJNVurxa7Y",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/911916?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt16360004/",
+      "release": "https://www.youtube.com/watch?v=ngJNVurxa7Y",
+      "poster": "https://images.metahub.space/poster/medium/tt16360004/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/ngJNVurxa7Y/sd1.jpg",
+        "https://i.ytimg.com/vi/ngJNVurxa7Y/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Sony Pictures Animation"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T23:45:40.091Z"
+  },
+  {
+    "id": "tmdb-movie-1480377",
+    "title": "Скуф",
+    "type": "movie",
+    "genres": [
+      "Комедия"
+    ],
+    "studios": [],
+    "description": "Узнав, что дочь не позвала его на свадьбу, Аркадий пытается изменить свою жизнь и восстановить их отношения. Российский кинопрокат отменён, новой даты премьеры пока нет.",
+    "poster": "assets/tmdb-movie-1480377-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1480377-still-1.jpg",
+      "assets/tmdb-movie-1480377-still-2.jpg"
+    ],
+    "releaseDate": null,
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=LjZXcStSMx8",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1480377?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt36948785/",
+      "release": "https://nsn.fm/amp/culture/film-skuf-s-blogerom-zubarevym-i-ne-vyidet-v-rossiiskii-prokat",
+      "poster": "https://live.metahub.space/poster/medium/tt36948785/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/LjZXcStSMx8/sd1.jpg",
+        "https://i.ytimg.com/vi/LjZXcStSMx8/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "HypeFilms"
+    ],
+    "origin": "russian",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T23:45:40.060Z"
+  },
+  {
+    "id": "tmdb-movie-421892",
+    "title": "Шрэк 5",
+    "type": "movie",
+    "genres": [
+      "Animation",
+      "Приключения",
+      "Комедия"
+    ],
+    "studios": [],
+    "description": "Шрэк и его семья возвращаются в новой истории вместе с Ослом и другими героями Далёкого-Далёкого королевства.",
+    "poster": "assets/tmdb-movie-421892-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-421892-still-1.jpg",
+      "assets/tmdb-movie-421892-still-2.jpg"
+    ],
+    "releaseDate": "2027-06-30",
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=Swiz1XyfhcI",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/421892?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt6113186/",
+      "release": "https://www.youtube.com/watch?v=Swiz1XyfhcI",
+      "poster": "https://images.metahub.space/poster/medium/tt6113186/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/Swiz1XyfhcI/sd1.jpg",
+        "https://i.ytimg.com/vi/Swiz1XyfhcI/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "DreamWorks Animation"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T23:45:40.028Z"
+  },
+  {
+    "id": "tmdb-movie-1623160",
+    "title": "Прокси",
+    "type": "movie",
+    "genres": [
+      "Триллер"
+    ],
+    "studios": [],
+    "description": "Накануне Рождества мужчина приходит в полицию с признанием в убийствах, которое неожиданно раскрывает связь с закрытым делом.",
+    "poster": "assets/tmdb-movie-1623160-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1623160-still-1.jpg",
+      "assets/tmdb-movie-1623160-still-2.jpg"
+    ],
+    "releaseDate": "2026-12-11",
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=drVqSxPSa6w",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1623160?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt38973703/",
+      "release": "https://about.netflix.com/en/news/netflix-drops-the-trailer-and-new-images-for-this-christmas-thriller-proxies",
+      "poster": "https://live.metahub.space/poster/medium/tt38973703/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/drVqSxPSa6w/sd1.jpg",
+        "https://i.ytimg.com/vi/drVqSxPSa6w/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Netflix"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T23:45:39.997Z"
+  },
+  {
+    "id": "tmdb-movie-71552",
+    "title": "Американский пирог: Все в сборе",
+    "type": "movie",
+    "genres": [
+      "Комедия"
+    ],
+    "studios": [],
+    "description": "Друзья возвращаются в родной город на встречу выпускников и вспоминают, какими были в школе.",
+    "poster": "assets/tmdb-movie-71552-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-71552-still-1.jpg",
+      "assets/tmdb-movie-71552-still-2.jpg"
+    ],
+    "releaseDate": "2012-04-06",
+    "rating": 6.7,
+    "ratingSource": "IMDb",
+    "status": "backlog",
+    "trailer": "https://www.youtube.com/watch?v=fVkBlwcvl2c",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/71552?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt1605630/",
+      "release": "https://www.imdb.com/title/tt1605630/releaseinfo/",
+      "poster": "https://images.metahub.space/poster/medium/tt1605630/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/fVkBlwcvl2c/sd1.jpg",
+        "https://i.ytimg.com/vi/fVkBlwcvl2c/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Universal Pictures"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T23:45:39.965Z"
+  },
+  {
+    "id": "tmdb-movie-8273",
+    "title": "Американский пирог 3: Свадьба",
+    "type": "movie",
+    "genres": [
+      "Комедия"
+    ],
+    "studios": [],
+    "description": "Джим и Мишель готовятся к свадьбе, а их друзья вмешиваются в приготовления.",
+    "poster": "assets/tmdb-movie-8273-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-8273-still-1.jpg",
+      "assets/tmdb-movie-8273-still-2.jpg"
+    ],
+    "releaseDate": "2003-08-01",
+    "rating": 6.3,
+    "ratingSource": "IMDb",
+    "status": "backlog",
+    "trailer": "https://www.youtube.com/watch?v=idEa4VrYSbw",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/8273?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt0328828/",
+      "release": "https://www.imdb.com/title/tt0328828/releaseinfo/",
+      "poster": "https://images.metahub.space/poster/medium/tt0328828/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/idEa4VrYSbw/sd1.jpg",
+        "https://i.ytimg.com/vi/idEa4VrYSbw/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Universal Pictures"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T23:45:39.934Z"
+  },
+  {
+    "id": "tmdb-movie-2770",
+    "title": "Американский пирог 2",
+    "type": "movie",
+    "genres": [
+      "Комедия"
+    ],
+    "studios": [],
+    "description": "После первого курса друзья снимают дом у озера, чтобы провести лето вместе.",
+    "poster": "assets/tmdb-movie-2770-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-2770-still-1.jpg",
+      "assets/tmdb-movie-2770-still-2.jpg"
+    ],
+    "releaseDate": "2001-08-10",
+    "rating": 6.5,
+    "ratingSource": "IMDb",
+    "status": "backlog",
+    "trailer": "https://www.youtube.com/watch?v=cSGvEfL0qRM",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/2770?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt0252866/",
+      "release": "https://www.imdb.com/title/tt0252866/releaseinfo/",
+      "poster": "https://images.metahub.space/poster/medium/tt0252866/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/cSGvEfL0qRM/hq1.jpg",
+        "https://i.ytimg.com/vi/cSGvEfL0qRM/hq2.jpg"
+      ]
+    },
+    "platforms": [
+      "Universal Pictures"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T23:45:39.902Z"
+  },
+  {
+    "id": "tmdb-movie-2105",
+    "title": "Американский пирог",
+    "type": "movie",
+    "genres": [
+      "Комедия"
+    ],
+    "studios": [],
+    "description": "Четверо школьных друзей заключают пакт и пытаются выполнить его до выпускного вечера.",
+    "poster": "assets/tmdb-movie-2105-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-2105-still-1.jpg",
+      "assets/tmdb-movie-2105-still-2.jpg"
+    ],
+    "releaseDate": "1999-07-09",
+    "rating": 7,
+    "ratingSource": "IMDb",
+    "status": "backlog",
+    "trailer": "https://www.youtube.com/watch?v=iUZ3Yxok6N8",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/2105?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt0163651/",
+      "release": "https://www.imdb.com/title/tt0163651/releaseinfo/",
+      "poster": "https://images.metahub.space/poster/medium/tt0163651/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/iUZ3Yxok6N8/sd1.jpg",
+        "https://i.ytimg.com/vi/iUZ3Yxok6N8/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Universal Pictures"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T23:45:39.871Z"
+  },
+  {
+    "id": "tmdb-movie-1049471",
+    "title": "Последствия",
+    "type": "movie",
+    "genres": [
+      "Комедия",
+      "Криминал",
+      "Драма"
+    ],
+    "studios": [],
+    "description": "Когда голливудской звезде угрожают публикацией компромата, актёр пытается разобраться с последствиями старых поступков.",
+    "poster": "assets/tmdb-movie-1049471-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1049471-still-1.jpg",
+      "assets/tmdb-movie-1049471-still-2.jpg"
+    ],
+    "releaseDate": "2026-04-10",
+    "rating": 4.5,
+    "ratingSource": "IMDb",
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=NQQqInahTAM",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1049471?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt23724682/",
+      "release": "https://www.imdb.com/title/tt23724682/releaseinfo/",
+      "poster": "https://images.metahub.space/poster/medium/tt23724682/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/NQQqInahTAM/sd1.jpg",
+        "https://i.ytimg.com/vi/NQQqInahTAM/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Apple TV"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T23:45:39.838Z"
+  },
+  {
+    "id": "tmdb-movie-1059126",
+    "title": "Дорога в один конец",
+    "type": "movie",
+    "genres": [
+      "Криминал",
+      "Триллер"
+    ],
+    "studios": [],
+    "description": "Водитель преступной группы везёт пассажира на встречу с боссом и понимает, что того ждёт расправа.",
+    "poster": "assets/tmdb-movie-1059126-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1059126-still-1.jpg",
+      "assets/tmdb-movie-1059126-still-2.jpg"
+    ],
+    "releaseDate": "2024-01-18",
+    "rating": 5.3,
+    "ratingSource": "IMDb",
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=vV53HYs1dFE",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1059126?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt24131660/",
+      "release": "https://paradisegroup.ru/catalog/2378",
+      "poster": "https://images.metahub.space/poster/medium/tt24131660/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/vV53HYs1dFE/sd1.jpg",
+        "https://i.ytimg.com/vi/vV53HYs1dFE/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Samuel Goldwyn Films"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T23:45:39.807Z"
+  },
+  {
+    "id": "tmdb-movie-1077782",
+    "title": "Киллер в отставке",
+    "type": "movie",
+    "genres": [
+      "Боевик",
+      "Комедия",
+      "Криминал"
+    ],
+    "studios": [],
+    "description": "Опытному киллеру поручают обучить преемника, но новое задание заставляет их действовать заодно.",
+    "poster": "assets/tmdb-movie-1077782-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1077782-still-1.jpg",
+      "assets/tmdb-movie-1077782-still-2.jpg"
+    ],
+    "releaseDate": "2025-02-21",
+    "rating": 5.3,
+    "ratingSource": "IMDb",
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=vAGp4TkTbAE",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1077782?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt26442053/",
+      "release": "https://www.imdb.com/title/tt26442053/releaseinfo/",
+      "poster": "https://images.metahub.space/poster/medium/tt26442053/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/vAGp4TkTbAE/sd1.jpg",
+        "https://i.ytimg.com/vi/vAGp4TkTbAE/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Paramount Movies"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T23:45:39.777Z"
+  },
+  {
+    "id": "tmdb-movie-1472837",
+    "title": "The Mark",
+    "type": "movie",
+    "genres": [
+      "Боевик",
+      "Триллер"
+    ],
+    "studios": [],
+    "description": "Разоблачённая агентка перекладывает своё прикрытие на ничего не подозревающего отца-одиночку, а затем пытается спасти его.",
+    "poster": "assets/tmdb-movie-1472837-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1472837-still-1.jpg",
+      "assets/tmdb-movie-1472837-still-2.jpg"
+    ],
+    "releaseDate": "2027-02-19",
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=VYkCfiy0hNk",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1472837?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt6823886/",
+      "release": "https://theavenue.film/movies/the-mark",
+      "poster": "https://cdn.i2ic.com/highland/avenue_posters/avenue_poster_1795144622.jpg",
+      "gallery": [
+        "https://i.ytimg.com/vi/VYkCfiy0hNk/sd1.jpg",
+        "https://i.ytimg.com/vi/VYkCfiy0hNk/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "The Avenue"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T23:45:39.745Z"
+  },
+  {
+    "id": "tmdb-tv-131142-s1",
+    "title": "История любви",
+    "type": "series",
+    "genres": [
+      "Биография",
+      "Драма",
+      "Мелодрама"
+    ],
+    "studios": [],
+    "description": "История отношений Джона Кеннеди-младшего и Кэролин Бессетт, которые пытаются сохранить личную жизнь под пристальным вниманием прессы.",
+    "poster": "assets/tmdb-tv-131142-s1-poster.jpg",
+    "gallery": [
+      "assets/tmdb-tv-131142-s1-still-1.jpg",
+      "assets/tmdb-tv-131142-s1-still-2.jpg"
+    ],
+    "releaseDate": "2026-02-12",
+    "rating": 7.3,
+    "ratingSource": "IMDb сериала",
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=Gw2RakWShdE",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/tv/131142/season/1?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt15232564/",
+      "release": "https://www.fxnetworks.com/shows/love-story",
+      "poster": "https://images.metahub.space/poster/medium/tt15232564/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/Gw2RakWShdE/sd1.jpg",
+        "https://i.ytimg.com/vi/Gw2RakWShdE/sd2.jpg"
+      ],
+      "seasons": "https://www.themoviedb.org/tv/131142/seasons"
+    },
+    "platforms": [
+      "FX"
+    ],
+    "origin": "foreign",
+    "season": 1,
+    "seasons": [
+      {
+        "number": 1,
+        "releaseDate": "2026-02-12",
+        "episodes": [
+          {
+            "number": 1,
+            "date": "2026-02-12",
+            "title": "Pilot"
+          },
+          {
+            "number": 2,
+            "date": "2026-02-12",
+            "title": "The Pools Party"
+          },
+          {
+            "number": 3,
+            "date": "2026-02-12",
+            "title": "America's Widow"
+          },
+          {
+            "number": 4,
+            "date": "2026-02-19",
+            "title": "I Love You"
+          },
+          {
+            "number": 5,
+            "date": "2026-02-26",
+            "title": "Battery Park"
+          },
+          {
+            "number": 6,
+            "date": "2026-03-05",
+            "title": "The Wedding"
+          },
+          {
+            "number": 7,
+            "date": "2026-03-12",
+            "title": "Obsession"
+          },
+          {
+            "number": 8,
+            "date": "2026-03-19",
+            "title": "Exit Strategy"
+          },
+          {
+            "number": 9,
+            "date": "2026-03-26",
+            "title": "Search and Recovery"
+          }
+        ]
+      }
+    ],
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T23:45:39.713Z"
+  },
+  {
+    "id": "tmdb-movie-1075519",
+    "title": "Взломщик",
+    "type": "movie",
+    "genres": [
+      "Боевик",
+      "Криминал",
+      "Детектив"
+    ],
+    "studios": [],
+    "description": "Выйдя из тюрьмы, взломщик пытается наладить отношения с семьёй, но прошлое возвращает его к прежнему ремеслу.",
+    "poster": "assets/tmdb-movie-1075519-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1075519-still-1.jpg",
+      "assets/tmdb-movie-1075519-still-2.jpg"
+    ],
+    "releaseDate": "2023-02-03",
+    "rating": 4.9,
+    "ratingSource": "IMDb",
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=tfAg2ylTqPo",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1075519?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt15829724/",
+      "release": "https://www.imdb.com/title/tt15829724/releaseinfo/",
+      "poster": "https://images.metahub.space/poster/medium/tt15829724/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/tfAg2ylTqPo/sd1.jpg",
+        "https://i.ytimg.com/vi/tfAg2ylTqPo/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Screen Media"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T23:45:39.682Z"
+  },
+  {
+    "id": "tmdb-movie-1526018",
+    "title": "Жизнь по вызову. Фильм",
+    "type": "movie",
+    "genres": [
+      "Драма",
+      "Криминал"
+    ],
+    "studios": [],
+    "description": "Александр Шмидт стремится расширить влияние и становится мишенью международного картеля.",
+    "poster": "assets/tmdb-movie-1526018-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1526018-still-1.jpg",
+      "assets/tmdb-movie-1526018-still-2.jpg"
+    ],
+    "releaseDate": "2025-08-23",
+    "rating": 5.2,
+    "ratingSource": "IMDb",
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=pCxlbEFODMA",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1526018?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt37565810/",
+      "release": "https://www.kinopoisk.ru/film/8426540/",
+      "poster": "https://live.metahub.space/poster/medium/tt37565810/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/pCxlbEFODMA/sd1.jpg",
+        "https://i.ytimg.com/vi/pCxlbEFODMA/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "КИОН"
+    ],
+    "origin": "russian",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T23:45:39.650Z"
+  },
+  {
+    "id": "tmdb-movie-1372443",
+    "title": "Мистер Иррелевант: История Джона Таггла",
+    "type": "movie",
+    "genres": [
+      "Драма"
+    ],
+    "studios": [],
+    "description": "Джон Таггл попадает в НФЛ последним номером драфта и получает шанс проявить себя в команде Билла Парселлса.",
+    "poster": "assets/tmdb-movie-1372443-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1372443-still-1.jpg",
+      "assets/tmdb-movie-1372443-still-2.jpg"
+    ],
+    "releaseDate": "2026-12-25",
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=5DddMUVQ5xQ",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1372443?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt30093348/",
+      "release": "https://www.youtube.com/watch?v=5DddMUVQ5xQ",
+      "poster": "https://live.metahub.space/poster/medium/tt30093348/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/5DddMUVQ5xQ/sd1.jpg",
+        "https://i.ytimg.com/vi/5DddMUVQ5xQ/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Paramount Pictures"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T23:45:39.619Z"
+  },
+  {
+    "id": "tmdb-movie-1284016",
+    "title": "Это хит!",
+    "type": "movie",
+    "genres": [
+      "Комедия",
+      "Драма",
+      "Музыка"
+    ],
+    "studios": [],
+    "description": "Когда бывшая поп-звезда превращает его песню в хит, свадебный певец пытается добиться признания авторства.",
+    "poster": "assets/tmdb-movie-1284016-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1284016-still-1.jpg",
+      "assets/tmdb-movie-1284016-still-2.jpg"
+    ],
+    "releaseDate": "2026-07-16",
+    "rating": 6.7,
+    "ratingSource": "IMDb",
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=j5Ik7JgMwRc",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1284016?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt32267691/",
+      "release": "https://www.youtube.com/watch?v=j5Ik7JgMwRc",
+      "poster": "https://images.metahub.space/poster/medium/tt32267691/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/j5Ik7JgMwRc/sd1.jpg",
+        "https://i.ytimg.com/vi/j5Ik7JgMwRc/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Экспонента Фильм"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T23:45:39.588Z"
+  },
+  {
+    "id": "tmdb-tv-157769-s1",
+    "title": "Два холма",
+    "type": "series",
+    "genres": [
+      "Комедия",
+      "Фантастика"
+    ],
+    "studios": [],
+    "description": "Учительница из благополучного экогорода встречает парня из мира за его стенами, и привычный порядок начинает рушиться.",
+    "poster": "assets/tmdb-tv-157769-s1-poster.jpg",
+    "gallery": [
+      "assets/tmdb-tv-157769-s1-still-1.jpg",
+      "assets/tmdb-tv-157769-s1-still-2.jpg"
+    ],
+    "releaseDate": "2022-04-28",
+    "rating": 6.1,
+    "ratingSource": "IMDb сериала",
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=EjcetAXcSf8",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/tv/157769/season/1?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt15474794/",
+      "release": "https://start.ru/watch/dva-holma/trailers",
+      "poster": "https://live.metahub.space/poster/medium/tt15474794/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/EjcetAXcSf8/sd1.jpg",
+        "https://i.ytimg.com/vi/EjcetAXcSf8/sd2.jpg"
+      ],
+      "seasons": "https://www.themoviedb.org/tv/157769/seasons"
+    },
+    "platforms": [
+      "START"
+    ],
+    "origin": "russian",
+    "season": 1,
+    "seasons": [
+      {
+        "number": 1,
+        "releaseDate": "2022-04-28",
+        "episodes": [
+          {
+            "number": 1,
+            "date": "2022-04-28",
+            "title": "Серия 1"
+          },
+          {
+            "number": 2,
+            "date": "2022-04-28",
+            "title": "Серия 2"
+          },
+          {
+            "number": 3,
+            "date": "2022-04-28",
+            "title": "Серия 3"
+          },
+          {
+            "number": 4,
+            "date": "2022-05-05",
+            "title": "Серия 4"
+          },
+          {
+            "number": 5,
+            "date": "2022-05-12",
+            "title": "Серия 5"
+          },
+          {
+            "number": 6,
+            "date": "2022-05-19",
+            "title": "Серия 6"
+          },
+          {
+            "number": 7,
+            "date": "2022-05-26",
+            "title": "Серия 7"
+          },
+          {
+            "number": 8,
+            "date": "2022-06-02",
+            "title": "Серия 8"
+          },
+          {
+            "number": 9,
+            "date": "2022-06-09",
+            "title": "Серия 9"
+          },
+          {
+            "number": 10,
+            "date": "2022-06-16",
+            "title": "Серия 10"
+          },
+          {
+            "number": 11,
+            "date": "2022-06-23",
+            "title": "Серия 11"
+          },
+          {
+            "number": 12,
+            "date": "2022-06-30",
+            "title": "Серия 12"
+          },
+          {
+            "number": 13,
+            "date": "2022-07-07",
+            "title": "Серия 13"
+          }
+        ]
+      }
+    ],
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T23:45:39.558Z"
+  },
+  {
+    "id": "tmdb-movie-1248832",
+    "title": "Диггер",
+    "type": "movie",
+    "genres": [
+      "Комедия",
+      "Драма"
+    ],
+    "studios": [],
+    "description": "Нефтяной магнат пытается доказать, что может спасти мир от катастрофы, которую сам помог спровоцировать.",
+    "poster": "assets/tmdb-movie-1248832-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1248832-still-1.jpg",
+      "assets/tmdb-movie-1248832-still-2.jpg"
+    ],
+    "releaseDate": "2026-10-02",
+    "rating": null,
+    "ratingSource": null,
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=qORTe1wW3Wg",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1248832?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt31450459/",
+      "release": "https://www.imdb.com/title/tt31450459/releaseinfo/",
+      "poster": "https://images.metahub.space/poster/medium/tt31450459/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/qORTe1wW3Wg/sd1.jpg",
+        "https://i.ytimg.com/vi/qORTe1wW3Wg/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Warner Bros."
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T23:45:39.526Z"
+  },
+  {
+    "id": "tmdb-movie-1037925",
+    "title": "Как стать миллиардером",
+    "type": "movie",
+    "genres": [
+      "Комедия"
+    ],
+    "studios": [],
+    "description": "Молодой сотрудник инвестиционной компании на Уолл-стрит придумывает способ разбогатеть и обойти конкурентов.",
+    "poster": "assets/tmdb-movie-1037925-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1037925-still-1.jpg",
+      "assets/tmdb-movie-1037925-still-2.jpg"
+    ],
+    "releaseDate": "2026-06-18",
+    "rating": 4.2,
+    "ratingSource": "IMDb",
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=Es_b5lWSQUM",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1037925?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt18950566/",
+      "release": "https://www.kinopoisk.ru/premiere/ru/2026/company/363/",
+      "poster": "https://images.metahub.space/poster/medium/tt18950566/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/Es_b5lWSQUM/sd1.jpg",
+        "https://i.ytimg.com/vi/Es_b5lWSQUM/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "World Pictures"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T23:45:39.495Z"
+  },
+  {
+    "id": "tmdb-movie-615777",
+    "title": "Вавилон",
+    "type": "movie",
+    "genres": [
+      "Комедия",
+      "Драма"
+    ],
+    "studios": [],
+    "description": "Актёры и начинающий продюсер пытаются найти своё место в Голливуде на переходе от немого кино к звуковому.",
+    "poster": "assets/tmdb-movie-615777-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-615777-still-1.jpg",
+      "assets/tmdb-movie-615777-still-2.jpg"
+    ],
+    "releaseDate": "2022-12-23",
+    "rating": 7.1,
+    "ratingSource": "IMDb",
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=5muQK7CuFtY",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/615777?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt10640346/",
+      "release": "https://www.imdb.com/title/tt10640346/releaseinfo/",
+      "poster": "https://images.metahub.space/poster/medium/tt10640346/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/5muQK7CuFtY/sd1.jpg",
+        "https://i.ytimg.com/vi/5muQK7CuFtY/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Paramount Pictures"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T23:45:39.464Z"
+  },
+  {
+    "id": "tmdb-movie-628878",
+    "title": "Парни под прикрытием",
+    "type": "movie",
+    "genres": [
+      "Боевик",
+      "Триллер"
+    ],
+    "studios": [],
+    "description": "Бывший морпех приезжает в Панаму для сделки по продаже оружия и оказывается между преступниками и спецслужбами.",
+    "poster": "assets/tmdb-movie-628878-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-628878-still-1.jpg",
+      "assets/tmdb-movie-628878-still-2.jpg"
+    ],
+    "releaseDate": "2022-03-17",
+    "rating": 3.6,
+    "ratingSource": "IMDb",
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=Gbdm7vcPdwI",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/628878?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt4029412/",
+      "release": "https://www.imdb.com/title/tt4029412/releaseinfo/",
+      "poster": "https://images.metahub.space/poster/medium/tt4029412/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/Gbdm7vcPdwI/sd1.jpg",
+        "https://i.ytimg.com/vi/Gbdm7vcPdwI/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Экспонента Фильм"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T23:45:39.426Z"
+  },
+  {
     "id": "tmdb-movie-15566",
     "title": "Пережить Рождество",
     "type": "movie",
@@ -29962,17 +31177,17 @@
       "Vendôme Pictures",
       "Saturn Films"
     ],
-    "description": "Торговец оружием Юрий Орлов узнаёт, что у него есть сын Антон. Тот идёт по стопам отца и становится его соперником. Российский прокат заявлен на январь 2027 года.",
+    "description": "Торговец оружием Юрий Орлов узнаёт, что у него есть сын Антон. Тот идёт по стопам отца и становится его соперником.",
     "poster": "assets/tmdb-movie-1124006-poster.jpg",
     "gallery": [
       "assets/tmdb-movie-1124006-gallery-1.jpg",
       "assets/tmdb-movie-1124006-gallery-2.jpg"
     ],
-    "releaseDate": null,
+    "releaseDate": "2027-01-22",
     "rating": null,
     "ratingSource": null,
     "status": "waiting",
-    "trailer": "https://www.youtube.com/watch?v=6ANmtY7Xtwg",
+    "trailer": "https://www.youtube.com/watch?v=3HPNGrjd4fk",
     "sources": {
       "tmdb": "https://www.themoviedb.org/movie/1124006?language=ru-RU",
       "releaseRussia": "https://www.proficinema.com/picture-making/detail.php?ID=460407",
@@ -29981,7 +31196,9 @@
       "suppliedVideo": "https://www.youtube.com/watch?v=3CuythO5VS0",
       "poster": "https://image.tmdb.org/t/p/w500/66mWiwl4sbg0mV0sxdR7XV5oUOw.jpg",
       "gallery1": "https://i.ytimg.com/vi/6ANmtY7Xtwg/sd2.jpg",
-      "gallery2": "https://i.ytimg.com/vi/6ANmtY7Xtwg/sd3.jpg"
+      "gallery2": "https://i.ytimg.com/vi/6ANmtY7Xtwg/sd3.jpg",
+      "previousTrailer": "https://www.youtube.com/watch?v=6ANmtY7Xtwg",
+      "release": "https://okko.tv/media/news/yurii-orlov-vozvrashaetsya-pervyi-tizer-oruzheinogo-barona-2-04-11-2026"
     },
     "platforms": [],
     "origin": "foreign",
