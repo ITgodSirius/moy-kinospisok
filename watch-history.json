@@ -1170,6 +1170,12 @@
       "kind": "reaction",
       "value": "like",
       "markedAt": "2026-12-04T21:45:32.224Z"
+    },
+    {
+      "card": "tmdb-tv-126308-s1",
+      "kind": "reaction",
+      "value": "like",
+      "markedAt": "2026-12-04T21:45:37.674Z"
     }
   ],
   "removed": [
