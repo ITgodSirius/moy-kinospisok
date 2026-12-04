@@ -1206,6 +1206,12 @@
       "kind": "reaction",
       "value": "like",
       "markedAt": "2026-12-04T21:46:04.707Z"
+    },
+    {
+      "card": "tmdb-movie-8373",
+      "kind": "reaction",
+      "value": "like",
+      "markedAt": "2026-12-04T21:46:08.575Z"
     }
   ],
   "removed": [
