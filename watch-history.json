@@ -1134,6 +1134,12 @@
       "kind": "watched",
       "value": true,
       "markedAt": "2026-12-02T09:58:20.579Z"
+    },
+    {
+      "card": "tmdb-tv-298852-s1",
+      "kind": "reaction",
+      "value": "like",
+      "markedAt": "2026-12-04T21:44:55.976Z"
     }
   ],
   "removed": [
