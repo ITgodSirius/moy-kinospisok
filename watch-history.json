@@ -1218,6 +1218,12 @@
       "kind": "reaction",
       "value": "like",
       "markedAt": "2026-12-04T21:46:11.307Z"
+    },
+    {
+      "card": "tmdb-movie-882569",
+      "kind": "reaction",
+      "value": "like",
+      "markedAt": "2026-12-04T21:46:30.408Z"
     }
   ],
   "removed": [
