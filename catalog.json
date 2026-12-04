@@ -1,5 +1,1604 @@
 [
   {
+    "id": "tmdb-movie-15566",
+    "title": "Пережить Рождество",
+    "type": "movie",
+    "genres": [
+      "Комедия",
+      "Мелодрама"
+    ],
+    "studios": [],
+    "description": "Одинокий миллионер платит незнакомой семье, чтобы провести Рождество в доме своего детства.",
+    "poster": "assets/tmdb-movie-15566-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-15566-still-1.jpg",
+      "assets/tmdb-movie-15566-still-2.jpg"
+    ],
+    "releaseDate": "2004-10-22",
+    "rating": 5.5,
+    "ratingSource": "IMDb",
+    "status": "backlog",
+    "trailer": "https://www.youtube.com/watch?v=3zh29pEpSDg",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/15566?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt0252028/",
+      "release": "https://www.imdb.com/title/tt0252028/releaseinfo/",
+      "poster": "https://images.metahub.space/poster/medium/tt0252028/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/3zh29pEpSDg/sd1.jpg",
+        "https://i.ytimg.com/vi/3zh29pEpSDg/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "DreamWorks Pictures"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T21:54:40.982Z"
+  },
+  {
+    "id": "tmdb-tv-136738-s1",
+    "title": "Волк как я",
+    "type": "series",
+    "genres": [
+      "Комедия",
+      "Драма",
+      "Фэнтези"
+    ],
+    "studios": [],
+    "description": "Овдовевший Гэри знакомится с Мэри, которая скрывает причину, по которой не может позволить себе сблизиться с ним и его дочерью.",
+    "poster": "assets/tmdb-tv-136738-s1-poster.jpg",
+    "gallery": [
+      "assets/tmdb-tv-136738-s1-still-1.jpg",
+      "assets/tmdb-tv-136738-s1-still-2.jpg"
+    ],
+    "releaseDate": "2022-01-13",
+    "rating": 7.3,
+    "ratingSource": "IMDb сериала",
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=jROlroymMgE",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/tv/136738/season/1?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt14452228/",
+      "release": "https://www.imdb.com/title/tt14452228/releaseinfo/",
+      "poster": "https://images.metahub.space/poster/medium/tt14452228/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/jROlroymMgE/sd1.jpg",
+        "https://i.ytimg.com/vi/jROlroymMgE/sd2.jpg"
+      ],
+      "seasons": "https://www.themoviedb.org/tv/136738/seasons"
+    },
+    "platforms": [
+      "Peacock"
+    ],
+    "origin": "foreign",
+    "season": 1,
+    "seasons": [
+      {
+        "number": 1,
+        "releaseDate": "2022-01-13",
+        "episodes": [
+          {
+            "number": 1,
+            "date": "2022-01-13",
+            "title": "Episode 1"
+          },
+          {
+            "number": 2,
+            "date": "2022-01-13",
+            "title": "Episode 2"
+          },
+          {
+            "number": 3,
+            "date": "2022-01-13",
+            "title": "Episode 3"
+          },
+          {
+            "number": 4,
+            "date": "2022-01-13",
+            "title": "Episode 4"
+          },
+          {
+            "number": 5,
+            "date": "2022-01-13",
+            "title": "Episode 5"
+          },
+          {
+            "number": 6,
+            "date": "2022-01-13",
+            "title": "Episode 6"
+          }
+        ]
+      }
+    ],
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T21:54:40.953Z"
+  },
+  {
+    "id": "tmdb-tv-207863-s3",
+    "title": "Мэйфейрские ведьмы",
+    "type": "series",
+    "genres": [
+      "Драма",
+      "Фэнтези"
+    ],
+    "studios": [],
+    "description": "В третьем сезоне история семьи Мэйфейр переносится в Сейлем, где героиням предстоит столкнуться с местным ковеном.",
+    "poster": "assets/tmdb-tv-207863-s3-poster.jpg",
+    "gallery": [
+      "assets/tmdb-tv-207863-s3-still-1.jpg",
+      "assets/tmdb-tv-207863-s3-still-2.jpg"
+    ],
+    "releaseDate": "2026-12-30",
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=NLbrYUlMdhc",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/tv/207863/season/3?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt15428778/",
+      "release": "https://okko.tv/media/news/treiler-tretego-sezona-meifeirskikh-vedm-20-11-2026",
+      "poster": "https://images.metahub.space/poster/medium/tt15428778/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/NLbrYUlMdhc/sd1.jpg",
+        "https://i.ytimg.com/vi/NLbrYUlMdhc/sd2.jpg"
+      ],
+      "seasons": "https://www.themoviedb.org/tv/207863/seasons"
+    },
+    "platforms": [
+      "AMC"
+    ],
+    "origin": "foreign",
+    "season": 3,
+    "seasons": [
+      {
+        "number": 3,
+        "releaseDate": "2026-12-30",
+        "episodes": [
+          {
+            "number": 1,
+            "date": "2026-12-30",
+            "title": "TBA"
+          }
+        ]
+      }
+    ],
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T21:54:40.923Z"
+  },
+  {
+    "id": "tmdb-tv-99737-s1",
+    "title": "Зимний король",
+    "type": "series",
+    "genres": [
+      "Драма",
+      "Фэнтези"
+    ],
+    "studios": [],
+    "description": "Бывший воин вспоминает, как Артур вернулся в разобщённую Британию и попытался объединить её.",
+    "poster": "assets/tmdb-tv-99737-s1-poster.jpg",
+    "gallery": [
+      "assets/tmdb-tv-99737-s1-still-1.jpg",
+      "assets/tmdb-tv-99737-s1-still-2.jpg"
+    ],
+    "releaseDate": "2023-08-20",
+    "rating": 6,
+    "ratingSource": "IMDb сериала",
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=oZLAtg-yuPA",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/tv/99737/season/1?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt11716756/",
+      "release": "https://www.imdb.com/title/tt11716756/releaseinfo/",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/473/1182776.jpg",
+      "gallery": [
+        "https://i.ytimg.com/vi/oZLAtg-yuPA/sd1.jpg",
+        "https://i.ytimg.com/vi/oZLAtg-yuPA/sd2.jpg"
+      ],
+      "seasons": "https://www.themoviedb.org/tv/99737/seasons"
+    },
+    "platforms": [
+      "MGM+"
+    ],
+    "origin": "foreign",
+    "season": 1,
+    "seasons": [
+      {
+        "number": 1,
+        "releaseDate": "2023-08-20",
+        "episodes": [
+          {
+            "number": 1,
+            "date": "2023-08-20",
+            "title": "Episode One"
+          },
+          {
+            "number": 2,
+            "date": "2023-08-27",
+            "title": "Episode Two"
+          },
+          {
+            "number": 3,
+            "date": "2023-09-10",
+            "title": "Episode Three"
+          },
+          {
+            "number": 4,
+            "date": "2023-09-17",
+            "title": "Episode Four"
+          },
+          {
+            "number": 5,
+            "date": "2023-09-24",
+            "title": "Episode Five"
+          },
+          {
+            "number": 6,
+            "date": "2023-10-08",
+            "title": "Episode Six"
+          },
+          {
+            "number": 7,
+            "date": "2023-10-15",
+            "title": "Episode Seven"
+          },
+          {
+            "number": 8,
+            "date": "2023-10-22",
+            "title": "Episode Eight"
+          },
+          {
+            "number": 9,
+            "date": "2023-10-29",
+            "title": "Episode Nine"
+          },
+          {
+            "number": 10,
+            "date": "2023-11-05",
+            "title": "Episode Ten"
+          }
+        ]
+      }
+    ],
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T21:54:40.894Z"
+  },
+  {
+    "id": "tmdb-movie-953295",
+    "title": "Вольтрон",
+    "type": "movie",
+    "genres": [
+      "Фантастика",
+      "Боевик"
+    ],
+    "studios": [],
+    "description": "Новое поколение пилотов объединяет гигантские машины в Вольтрона, чтобы дать отпор общему врагу.",
+    "poster": "assets/tmdb-movie-953295-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-953295-still-1.jpg",
+      "assets/tmdb-movie-953295-still-2.jpg"
+    ],
+    "releaseDate": "2027-05-05",
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=jQtm7THrP_M",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/953295?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt0472429/",
+      "release": "https://www.youtube.com/watch?v=jQtm7THrP_M",
+      "poster": "https://live.metahub.space/poster/medium/tt0472429/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/jQtm7THrP_M/sd1.jpg",
+        "https://i.ytimg.com/vi/jQtm7THrP_M/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Prime Video"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T21:54:40.864Z"
+  },
+  {
+    "id": "tmdb-movie-1283515",
+    "title": "Тайный дневник Верити",
+    "type": "movie",
+    "genres": [
+      "Криминал",
+      "Драма",
+      "Детектив"
+    ],
+    "studios": [],
+    "description": "Писательница берётся закончить книги известной коллеги и находит в её доме рукопись с тревожными семейными признаниями.",
+    "poster": "assets/tmdb-movie-1283515-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1283515-still-1.jpg",
+      "assets/tmdb-movie-1283515-still-2.jpg"
+    ],
+    "releaseDate": "2026-10-08",
+    "rating": null,
+    "ratingSource": null,
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=xdPMKhjMSFs",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1283515?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt32261958/",
+      "release": "https://www.kinometro.ru/release/card/id/57391",
+      "poster": "https://images.metahub.space/poster/medium/tt32261958/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/xdPMKhjMSFs/sd1.jpg",
+        "https://i.ytimg.com/vi/xdPMKhjMSFs/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Amazon MGM Studios"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T21:54:40.834Z"
+  },
+  {
+    "id": "tmdb-movie-1288069",
+    "title": "Тенцинг",
+    "type": "movie",
+    "genres": [
+      "Приключения",
+      "Биография",
+      "Драма"
+    ],
+    "studios": [],
+    "description": "История Тенцинга Норгея, шерпа и альпиниста, который вместе с Эдмундом Хиллари первым поднялся на Эверест.",
+    "poster": "assets/tmdb-movie-1288069-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1288069-still-1.jpg",
+      "assets/tmdb-movie-1288069-still-2.jpg"
+    ],
+    "releaseDate": "2026-10-16",
+    "rating": 7.7,
+    "ratingSource": "IMDb",
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=KkYCY5YR12U",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1288069?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt6262770/",
+      "release": "https://www.imdb.com/title/tt6262770/releaseinfo/",
+      "poster": "https://images.metahub.space/poster/medium/tt6262770/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/KkYCY5YR12U/sd1.jpg",
+        "https://i.ytimg.com/vi/KkYCY5YR12U/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Apple TV"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T21:54:40.805Z"
+  },
+  {
+    "id": "tmdb-tv-218347-s1",
+    "title": "Дорогуша",
+    "type": "series",
+    "genres": [
+      "Комедия",
+      "Криминал",
+      "Драма"
+    ],
+    "studios": [],
+    "description": "Тихая и неприметная Рианнон теряет контроль над собой, и окружающие впервые замечают, на что она способна.",
+    "poster": "assets/tmdb-tv-218347-s1-poster.jpg",
+    "gallery": [
+      "assets/tmdb-tv-218347-s1-still-1.jpg",
+      "assets/tmdb-tv-218347-s1-still-2.jpg"
+    ],
+    "releaseDate": "2024-10-10",
+    "rating": 7.2,
+    "ratingSource": "IMDb сериала",
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=fLqrB7g_xvg",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/tv/218347/season/1?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt11218290/",
+      "release": "https://www.imdb.com/title/tt11218290/releaseinfo/",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/546/1365766.jpg",
+      "gallery": [
+        "https://i.ytimg.com/vi/fLqrB7g_xvg/sd1.jpg",
+        "https://i.ytimg.com/vi/fLqrB7g_xvg/sd2.jpg"
+      ],
+      "seasons": "https://www.themoviedb.org/tv/218347/seasons"
+    },
+    "platforms": [
+      "STARZ"
+    ],
+    "origin": "foreign",
+    "season": 1,
+    "seasons": [
+      {
+        "number": 1,
+        "releaseDate": "2024-10-10",
+        "episodes": [
+          {
+            "number": 1,
+            "date": "2024-10-10",
+            "title": "Sorry for Your Loss"
+          },
+          {
+            "number": 2,
+            "date": "2024-10-10",
+            "title": "This Sort of Thing Needs Some Feminine Energy"
+          },
+          {
+            "number": 3,
+            "date": "2024-10-10",
+            "title": "Black Spots in the Garage"
+          },
+          {
+            "number": 4,
+            "date": "2024-10-10",
+            "title": "Everybody Loves Julia"
+          },
+          {
+            "number": 5,
+            "date": "2024-10-10",
+            "title": "Someone’s Been a Naughty Girl"
+          },
+          {
+            "number": 6,
+            "date": "2024-10-10",
+            "title": "Life 2.0"
+          }
+        ]
+      }
+    ],
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T21:54:40.775Z"
+  },
+  {
+    "id": "tmdb-tv-247767-s2",
+    "title": "Студия",
+    "type": "series",
+    "genres": [
+      "Комедия",
+      "Драма"
+    ],
+    "studios": [],
+    "description": "Во втором сезоне команда голливудской киностудии продолжает искать баланс между амбициями авторов и требованиями бизнеса.",
+    "poster": "assets/tmdb-tv-247767-s2-poster.jpg",
+    "gallery": [
+      "assets/tmdb-tv-247767-s2-still-1.jpg",
+      "assets/tmdb-tv-247767-s2-still-2.jpg"
+    ],
+    "releaseDate": "2027-03-17",
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=1KooqnG5C00",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/tv/247767/season/2?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt23649128/",
+      "release": "https://www.youtube.com/watch?v=1KooqnG5C00",
+      "poster": "https://images.metahub.space/poster/medium/tt23649128/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/1KooqnG5C00/sd1.jpg",
+        "https://i.ytimg.com/vi/1KooqnG5C00/sd2.jpg"
+      ],
+      "seasons": "https://www.themoviedb.org/tv/247767/seasons"
+    },
+    "platforms": [
+      "Apple TV"
+    ],
+    "origin": "foreign",
+    "season": 2,
+    "seasons": [
+      {
+        "number": 2,
+        "releaseDate": "2027-03-17",
+        "episodes": [
+          {
+            "number": 1,
+            "date": "2027-03-17",
+            "title": "TBA"
+          },
+          {
+            "number": 2,
+            "date": "2027-03-24",
+            "title": "TBA"
+          },
+          {
+            "number": 3,
+            "date": "2027-03-31",
+            "title": "TBA"
+          },
+          {
+            "number": 4,
+            "date": "2027-04-07",
+            "title": "TBA"
+          },
+          {
+            "number": 5,
+            "date": "2027-04-14",
+            "title": "TBA"
+          },
+          {
+            "number": 6,
+            "date": "2027-04-21",
+            "title": "TBA"
+          },
+          {
+            "number": 7,
+            "date": "2027-04-28",
+            "title": "TBA"
+          },
+          {
+            "number": 8,
+            "date": "2027-05-05",
+            "title": "TBA"
+          },
+          {
+            "number": 9,
+            "date": "2027-05-12",
+            "title": "TBA"
+          },
+          {
+            "number": 10,
+            "date": "2027-05-19",
+            "title": "TBA"
+          }
+        ]
+      }
+    ],
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T21:54:40.745Z"
+  },
+  {
+    "id": "tmdb-movie-1417668",
+    "title": "Звёздные войны: Старфайтер",
+    "type": "movie",
+    "genres": [
+      "Фантастика",
+      "Приключения",
+      "Боевик"
+    ],
+    "studios": [],
+    "description": "Одиночка сталкивается с тайнами своего прошлого и оказывается втянут в опасное путешествие по галактике.",
+    "poster": "assets/tmdb-movie-1417668-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1417668-still-1.jpg",
+      "assets/tmdb-movie-1417668-still-2.jpg"
+    ],
+    "releaseDate": "2027-05-28",
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=-2--8j4JRcI",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1417668?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt28069611/",
+      "release": "https://www.youtube.com/watch?v=-2--8j4JRcI",
+      "poster": "https://live.metahub.space/poster/medium/tt28069611/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/-2--8j4JRcI/sd1.jpg",
+        "https://i.ytimg.com/vi/-2--8j4JRcI/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Lucasfilm"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T21:54:40.716Z"
+  },
+  {
+    "id": "tmdb-movie-1442761",
+    "title": "Слэйграунд",
+    "type": "movie",
+    "genres": [
+      "Боевик",
+      "Ужасы",
+      "Триллер",
+      "Криминал"
+    ],
+    "studios": [],
+    "description": "Работник аттракциона ужасов приходит в себя рядом с телами коллег и пытается восстановить события ночи, пока его разыскивает полиция.",
+    "poster": "assets/tmdb-movie-1442761-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1442761-still-1.jpg",
+      "assets/tmdb-movie-1442761-still-2.jpg"
+    ],
+    "releaseDate": "2027-02-04",
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=XsReYk7AqPg",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1442761?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt37360759/",
+      "release": "https://www.kinometro.ru/release/card/id/57434",
+      "poster": "https://live.metahub.space/poster/medium/tt37360759/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/XsReYk7AqPg/sd1.jpg",
+        "https://i.ytimg.com/vi/XsReYk7AqPg/sd2.jpg"
+      ],
+      "official": "https://production.a24films.com/films/slayground"
+    },
+    "platforms": [
+      "A24"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T21:54:40.687Z"
+  },
+  {
+    "id": "tmdb-tv-117023-s1",
+    "title": "Красный дерматин",
+    "type": "series",
+    "genres": [
+      "Боевик",
+      "Приключения",
+      "Криминал"
+    ],
+    "studios": [],
+    "description": "Три женщины бегут из ночного клуба, а хозяин и его подручные отправляются за ними в погоню.",
+    "poster": "assets/tmdb-tv-117023-s1-poster.jpg",
+    "gallery": [
+      "assets/tmdb-tv-117023-s1-still-1.jpg",
+      "assets/tmdb-tv-117023-s1-still-2.jpg"
+    ],
+    "releaseDate": "2021-03-19",
+    "rating": 6.6,
+    "ratingSource": "IMDb сериала",
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=8hMlEHK3Y3Q",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/tv/117023/season/1?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt8690776/",
+      "release": "https://www.imdb.com/title/tt8690776/releaseinfo/",
+      "poster": "https://images.metahub.space/poster/medium/tt8690776/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/8hMlEHK3Y3Q/sd1.jpg",
+        "https://i.ytimg.com/vi/8hMlEHK3Y3Q/sd2.jpg"
+      ],
+      "seasons": "https://www.themoviedb.org/tv/117023/seasons"
+    },
+    "platforms": [
+      "Netflix"
+    ],
+    "origin": "foreign",
+    "season": 1,
+    "seasons": [
+      {
+        "number": 1,
+        "releaseDate": "2021-03-19",
+        "episodes": [
+          {
+            "number": 1,
+            "date": "2021-03-19",
+            "title": "Sofá de escay rojo"
+          },
+          {
+            "number": 2,
+            "date": "2021-03-19",
+            "title": "La realidad paralela"
+          },
+          {
+            "number": 3,
+            "date": "2021-03-19",
+            "title": "El amor de las putas"
+          },
+          {
+            "number": 4,
+            "date": "2021-03-19",
+            "title": "Polvo y sangre"
+          },
+          {
+            "number": 5,
+            "date": "2021-03-19",
+            "title": "La evasión"
+          },
+          {
+            "number": 6,
+            "date": "2021-03-19",
+            "title": "Liebres o zorra"
+          },
+          {
+            "number": 7,
+            "date": "2021-03-19",
+            "title": "Pensar con la polla"
+          },
+          {
+            "number": 8,
+            "date": "2021-03-19",
+            "title": "Trampa de osos"
+          }
+        ]
+      }
+    ],
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T21:54:40.658Z"
+  },
+  {
+    "id": "tmdb-movie-1425472",
+    "title": "Спасение",
+    "type": "movie",
+    "genres": [
+      "Вестерн",
+      "Триллер"
+    ],
+    "studios": [],
+    "description": "Когда дочь бывшего ковбоя похищают ради выкупа, он отправляется на её поиски вместе с её собакой.",
+    "poster": "assets/tmdb-movie-1425472-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1425472-still-1.jpg",
+      "assets/tmdb-movie-1425472-still-2.jpg"
+    ],
+    "releaseDate": "2027-01-29",
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=nzNYomSd5Ls",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1425472?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt35606013/",
+      "release": "https://www.youtube.com/watch?v=nzNYomSd5Ls",
+      "poster": "https://live.metahub.space/poster/medium/tt35606013/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/nzNYomSd5Ls/sd1.jpg",
+        "https://i.ytimg.com/vi/nzNYomSd5Ls/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Paramount Pictures"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T21:54:40.629Z"
+  },
+  {
+    "id": "tmdb-movie-701244",
+    "title": "Нажива",
+    "type": "movie",
+    "genres": [
+      "Триллер",
+      "Криминал"
+    ],
+    "studios": [],
+    "description": "Банковский охранник, кассир и опытный вор оказываются втянуты в аферу, где каждый ведёт собственную игру.",
+    "poster": "assets/tmdb-movie-701244-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-701244-still-1.jpg",
+      "assets/tmdb-movie-701244-still-2.jpg"
+    ],
+    "releaseDate": "2027-01-15",
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=a3DvMRnQBbQ",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/701244?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt12455636/",
+      "release": "https://www.youtube.com/watch?v=a3DvMRnQBbQ",
+      "poster": "https://live.metahub.space/poster/medium/tt12455636/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/a3DvMRnQBbQ/sd1.jpg",
+        "https://i.ytimg.com/vi/a3DvMRnQBbQ/sd2.jpg"
+      ]
+    },
+    "platforms": [],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T21:54:40.599Z"
+  },
+  {
+    "id": "tmdb-movie-1430841",
+    "title": "Призрак оперы",
+    "type": "movie",
+    "genres": [
+      "Триллер",
+      "Мелодрама",
+      "Детектив"
+    ],
+    "studios": [],
+    "description": "Молодая балерина приезжает в Париж и знакомится с загадочным музыкантом, пока в театре происходит череда необъяснимых событий.",
+    "poster": "assets/tmdb-movie-1430841-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1430841-still-1.jpg",
+      "assets/tmdb-movie-1430841-still-2.jpg"
+    ],
+    "releaseDate": "2027-01-07",
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=PVNcAS5PXd8",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1430841?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt37740990/",
+      "release": "https://www.kinopoisk.ru/film/10193505/",
+      "poster": "https://live.metahub.space/poster/medium/tt37740990/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/PVNcAS5PXd8/sd1.jpg",
+        "https://i.ytimg.com/vi/PVNcAS5PXd8/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Вольга"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T21:54:40.570Z"
+  },
+  {
+    "id": "tmdb-movie-1397972",
+    "title": "Паникуйте осторожно",
+    "type": "movie",
+    "genres": [
+      "Триллер",
+      "Драма"
+    ],
+    "studios": [],
+    "description": "Расследование выводит героев на след кибертеррориста, а цифровые улики заставляют их усомниться в том, чему они доверяют.",
+    "poster": "assets/tmdb-movie-1397972-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1397972-still-1.jpg",
+      "assets/tmdb-movie-1397972-still-2.jpg"
+    ],
+    "releaseDate": null,
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=sjLK-uc_axg",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1397972?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt34900169/",
+      "release": "https://www.youtube.com/watch?v=sjLK-uc_axg",
+      "poster": "https://live.metahub.space/poster/medium/tt34900169/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/sjLK-uc_axg/sd1.jpg",
+        "https://i.ytimg.com/vi/sjLK-uc_axg/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Warner Bros."
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T21:54:40.540Z"
+  },
+  {
+    "id": "tmdb-movie-1294189",
+    "title": "Мангуст",
+    "type": "movie",
+    "genres": [
+      "Боевик",
+      "Триллер"
+    ],
+    "studios": [],
+    "description": "Ветеран, которого обвиняют в преступлении, уходит от полиции на спортивном автомобиле. За погоней следит вся страна.",
+    "poster": "assets/tmdb-movie-1294189-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1294189-still-1.jpg",
+      "assets/tmdb-movie-1294189-still-2.jpg"
+    ],
+    "releaseDate": "2026-10-30",
+    "rating": null,
+    "ratingSource": null,
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=aHrMFtt40_Q",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1294189?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt13611778/",
+      "release": "https://www.imdb.com/title/tt13611778/releaseinfo/",
+      "poster": "https://images.metahub.space/poster/medium/tt13611778/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/aHrMFtt40_Q/sd1.jpg",
+        "https://i.ytimg.com/vi/aHrMFtt40_Q/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Code Entertainment"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T21:54:40.511Z"
+  },
+  {
+    "id": "tmdb-movie-1517333",
+    "title": "Кей-поп: Дебют",
+    "type": "movie",
+    "genres": [
+      "Музыка",
+      "Комедия"
+    ],
+    "studios": [],
+    "description": "Американка корейского происхождения тайком от семьи едет в Сеул, чтобы побороться за место в новой поп-группе.",
+    "poster": "assets/tmdb-movie-1517333-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1517333-still-1.jpg",
+      "assets/tmdb-movie-1517333-still-2.jpg"
+    ],
+    "releaseDate": "2027-02-26",
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=7gD0HseFe4s",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1517333?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt8992304/",
+      "release": "https://www.kpopthedebut.com/",
+      "poster": "https://live.metahub.space/poster/medium/tt8992304/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/7gD0HseFe4s/sd1.jpg",
+        "https://i.ytimg.com/vi/7gD0HseFe4s/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Paramount Pictures"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T21:54:40.481Z"
+  },
+  {
+    "id": "tmdb-tv-85021-s1",
+    "title": "Банды Лондона",
+    "type": "series",
+    "genres": [
+      "Боевик",
+      "Криминал",
+      "Драма"
+    ],
+    "studios": [],
+    "description": "После убийства главы лондонской преступной династии её наследник пытается удержать власть, пока соперники делят город.",
+    "poster": "assets/tmdb-tv-85021-s1-poster.jpg",
+    "gallery": [
+      "assets/tmdb-tv-85021-s1-still-1.jpg",
+      "assets/tmdb-tv-85021-s1-still-2.jpg"
+    ],
+    "releaseDate": "2020-04-23",
+    "rating": 8,
+    "ratingSource": "IMDb сериала",
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=VoJ_yZqhmAg",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/tv/85021/season/1?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt7661390/",
+      "release": "https://www.imdb.com/title/tt7661390/releaseinfo/",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/247/618565.jpg",
+      "gallery": [
+        "https://i.ytimg.com/vi/VoJ_yZqhmAg/sd1.jpg",
+        "https://i.ytimg.com/vi/VoJ_yZqhmAg/sd2.jpg"
+      ],
+      "seasons": "https://www.themoviedb.org/tv/85021/seasons"
+    },
+    "platforms": [
+      "Sky Atlantic"
+    ],
+    "origin": "foreign",
+    "season": 1,
+    "seasons": [
+      {
+        "number": 1,
+        "releaseDate": "2020-04-23",
+        "episodes": [
+          {
+            "number": 1,
+            "date": "2020-04-23",
+            "title": "Episode 1"
+          },
+          {
+            "number": 2,
+            "date": "2020-04-23",
+            "title": "Episode 2"
+          },
+          {
+            "number": 3,
+            "date": "2020-04-23",
+            "title": "Episode 3"
+          },
+          {
+            "number": 4,
+            "date": "2020-04-23",
+            "title": "Episode 4"
+          },
+          {
+            "number": 5,
+            "date": "2020-04-23",
+            "title": "Episode 5"
+          },
+          {
+            "number": 6,
+            "date": "2020-04-23",
+            "title": "Episode 6"
+          },
+          {
+            "number": 7,
+            "date": "2020-04-23",
+            "title": "Episode 7"
+          },
+          {
+            "number": 8,
+            "date": "2020-04-23",
+            "title": "Episode 8"
+          },
+          {
+            "number": 9,
+            "date": "2020-04-23",
+            "title": "Episode 9"
+          }
+        ]
+      }
+    ],
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T21:54:40.450Z"
+  },
+  {
+    "id": "tmdb-movie-1379537",
+    "title": "Галеристка",
+    "type": "movie",
+    "genres": [
+      "Триллер"
+    ],
+    "studios": [],
+    "description": "На ярмарке Art Basel в Майами отчаявшаяся галеристка пытается выдать мёртвого человека за произведение искусства.",
+    "poster": "assets/tmdb-movie-1379537-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1379537-still-1.jpg",
+      "assets/tmdb-movie-1379537-still-2.jpg"
+    ],
+    "releaseDate": "2026-12-04",
+    "rating": null,
+    "ratingSource": null,
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=2ZW9QDB_PHA",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1379537?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt34382912/",
+      "release": "https://www.imdb.com/title/tt34382912/releaseinfo/",
+      "poster": "https://images.metahub.space/poster/medium/tt34382912/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/2ZW9QDB_PHA/sd1.jpg",
+        "https://i.ytimg.com/vi/2ZW9QDB_PHA/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Roadside Attractions"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T21:54:40.419Z"
+  },
+  {
+    "id": "tmdb-movie-1168190",
+    "title": "Опасный дуэт",
+    "type": "movie",
+    "genres": [
+      "Боевик",
+      "Комедия",
+      "Криминал"
+    ],
+    "studios": [],
+    "description": "Двое сводных братьев после гибели отца встречаются на Гавайях и вместе расследуют его убийство.",
+    "poster": "assets/tmdb-movie-1168190-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1168190-still-1.jpg",
+      "assets/tmdb-movie-1168190-still-2.jpg"
+    ],
+    "releaseDate": "2026-01-28",
+    "rating": 6.4,
+    "ratingSource": "IMDb",
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=v8R0xDczERo",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1168190?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt33046197/",
+      "release": "https://www.imdb.com/title/tt33046197/releaseinfo/",
+      "poster": "https://images.metahub.space/poster/medium/tt33046197/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/v8R0xDczERo/sd1.jpg",
+        "https://i.ytimg.com/vi/v8R0xDczERo/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Prime Video"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T21:54:40.390Z"
+  },
+  {
+    "id": "tmdb-tv-331979-s1",
+    "title": "Наваждение",
+    "type": "series",
+    "genres": [
+      "Криминал",
+      "Детектив",
+      "Драма"
+    ],
+    "studios": [],
+    "description": "Художник получает заказ написать портрет загадочной женщины и постепенно узнаёт историю её необычной жизни.",
+    "poster": "assets/tmdb-tv-331979-s1-poster.jpg",
+    "gallery": [
+      "assets/tmdb-tv-331979-s1-still-1.jpg",
+      "assets/tmdb-tv-331979-s1-still-2.jpg"
+    ],
+    "releaseDate": "2027-01-06",
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=ENfs5tpbL5g",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/tv/331979/season/1?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt39749747/",
+      "release": "https://www.youtube.com/watch?v=ENfs5tpbL5g",
+      "poster": "https://live.metahub.space/poster/medium/tt39749747/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/ENfs5tpbL5g/sd1.jpg",
+        "https://i.ytimg.com/vi/ENfs5tpbL5g/sd2.jpg"
+      ],
+      "seasons": "https://www.themoviedb.org/tv/331979/seasons"
+    },
+    "platforms": [
+      "Disney+"
+    ],
+    "origin": "foreign",
+    "dorama": true,
+    "season": 1,
+    "seasons": [
+      {
+        "number": 1,
+        "releaseDate": "2027-01-06",
+        "episodes": [
+          {
+            "number": 1,
+            "date": "2026-09-24",
+            "title": "The Ghoul at Nasao"
+          },
+          {
+            "number": 2,
+            "date": "2026-09-24",
+            "title": "A Murder Suspect"
+          },
+          {
+            "number": 3,
+            "date": "2026-09-24",
+            "title": "An Unclosed Case"
+          },
+          {
+            "number": 4,
+            "date": "2026-09-24",
+            "title": "The Second Murderer"
+          },
+          {
+            "number": 5,
+            "date": "2026-09-24",
+            "title": "Something Buried"
+          },
+          {
+            "number": 6,
+            "date": "2026-09-24",
+            "title": "The Murderer’s Secret"
+          }
+        ]
+      }
+    ],
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T21:54:40.361Z"
+  },
+  {
+    "id": "tmdb-movie-1198984",
+    "title": "Мы хороним мертвецов",
+    "type": "movie",
+    "genres": [
+      "Ужасы",
+      "Триллер"
+    ],
+    "studios": [],
+    "description": "После военной катастрофы на Тасмании женщина ищет пропавшего мужа среди оживающих мертвецов.",
+    "poster": "assets/tmdb-movie-1198984-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1198984-still-1.jpg",
+      "assets/tmdb-movie-1198984-still-2.jpg"
+    ],
+    "releaseDate": "2026-01-02",
+    "rating": 5.6,
+    "ratingSource": "IMDb",
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=iE-W-wEJJqw",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1198984?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt29713093/",
+      "release": "https://www.imdb.com/title/tt29713093/releaseinfo/",
+      "poster": "https://images.metahub.space/poster/medium/tt29713093/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/iE-W-wEJJqw/sd1.jpg",
+        "https://i.ytimg.com/vi/iE-W-wEJJqw/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Vertical"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T21:54:40.332Z"
+  },
+  {
+    "id": "tmdb-tv-250203-s1",
+    "title": "Братья",
+    "type": "series",
+    "genres": [
+      "Комедия"
+    ],
+    "studios": [],
+    "description": "Мэттью Макконахи и Вуди Харрельсон играют версии самих себя. Давняя семейная тайна заставляет друзей задуматься, не братья ли они.",
+    "poster": "assets/tmdb-tv-250203-s1-poster.jpg",
+    "gallery": [
+      "assets/tmdb-tv-250203-s1-still-1.jpg",
+      "assets/tmdb-tv-250203-s1-still-2.jpg"
+    ],
+    "releaseDate": "2026-09-23",
+    "rating": null,
+    "ratingSource": null,
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=fIKFnzIcfcA",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/tv/250203/season/1?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt27133274/",
+      "release": "https://www.apple.com/tv-pr/originals/brothers/",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/642/1606577.jpg",
+      "gallery": [
+        "https://i.ytimg.com/vi/fIKFnzIcfcA/sd1.jpg",
+        "https://i.ytimg.com/vi/fIKFnzIcfcA/sd2.jpg"
+      ],
+      "seasons": "https://www.themoviedb.org/tv/250203/seasons"
+    },
+    "platforms": [
+      "Apple TV"
+    ],
+    "origin": "foreign",
+    "season": 1,
+    "seasons": [
+      {
+        "number": 1,
+        "releaseDate": "2026-09-23",
+        "episodes": [
+          {
+            "number": 1,
+            "date": "2026-09-23",
+            "title": "On the Road"
+          },
+          {
+            "number": 2,
+            "date": "2026-09-23",
+            "title": "The Hunt"
+          },
+          {
+            "number": 3,
+            "date": "2026-09-30",
+            "title": "Little Woody"
+          },
+          {
+            "number": 4,
+            "date": "2026-10-07",
+            "title": "The Band"
+          },
+          {
+            "number": 5,
+            "date": "2026-10-14",
+            "title": "Valentine's Day"
+          },
+          {
+            "number": 6,
+            "date": "2026-10-21",
+            "title": "The Dance"
+          },
+          {
+            "number": 7,
+            "date": "2026-10-28",
+            "title": "The Interview"
+          },
+          {
+            "number": 8,
+            "date": "2026-11-04",
+            "title": "On the Road Again…Again"
+          }
+        ]
+      }
+    ],
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T21:54:40.303Z"
+  },
+  {
+    "id": "tmdb-movie-1452168",
+    "title": "Бегемот!",
+    "type": "movie",
+    "genres": [
+      "Музыка",
+      "Драма"
+    ],
+    "studios": [],
+    "description": "Виолончелист Алекс возвращается в Лос-Анджелес после двадцати лет странствий, и музыка вновь меняет его жизнь.",
+    "poster": "assets/tmdb-movie-1452168-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1452168-still-1.jpg",
+      "assets/tmdb-movie-1452168-still-2.jpg"
+    ],
+    "releaseDate": "2026-12-04",
+    "rating": 7.2,
+    "ratingSource": "IMDb",
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=I6tMFYT9s7E",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1452168?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt36415529/",
+      "release": "https://press.searchlightpictures.com/behemoth",
+      "poster": "https://live.metahub.space/poster/medium/tt36415529/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/I6tMFYT9s7E/sd1.jpg",
+        "https://i.ytimg.com/vi/I6tMFYT9s7E/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Searchlight Pictures"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T21:54:40.273Z"
+  },
+  {
+    "id": "tmdb-tv-273160-s1",
+    "title": "Красота",
+    "type": "series",
+    "genres": [
+      "Драма",
+      "Ужасы",
+      "Детектив"
+    ],
+    "studios": [],
+    "description": "Двое агентов расследуют череду смертей, связанных с болезнью, которая сначала делает человека красивее.",
+    "poster": "assets/tmdb-tv-273160-s1-poster.jpg",
+    "gallery": [
+      "assets/tmdb-tv-273160-s1-still-1.jpg",
+      "assets/tmdb-tv-273160-s1-still-2.jpg"
+    ],
+    "releaseDate": "2026-01-21",
+    "rating": 6.6,
+    "ratingSource": "IMDb сериала",
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=5bDmmK15CNY",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/tv/273160/season/1?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt33517752/",
+      "release": "https://www.imdb.com/title/tt33517752/releaseinfo/",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/601/1504163.jpg",
+      "gallery": [
+        "https://i.ytimg.com/vi/5bDmmK15CNY/sd1.jpg",
+        "https://i.ytimg.com/vi/5bDmmK15CNY/sd2.jpg"
+      ],
+      "seasons": "https://www.themoviedb.org/tv/273160/seasons"
+    },
+    "platforms": [
+      "FX"
+    ],
+    "origin": "foreign",
+    "season": 1,
+    "seasons": [
+      {
+        "number": 1,
+        "releaseDate": "2026-01-21",
+        "episodes": [
+          {
+            "number": 1,
+            "date": "2026-01-21",
+            "title": "Beautiful Pilot"
+          },
+          {
+            "number": 2,
+            "date": "2026-01-21",
+            "title": "Beautiful Jordan"
+          },
+          {
+            "number": 3,
+            "date": "2026-01-21",
+            "title": "Beautiful Christopher Cross"
+          },
+          {
+            "number": 4,
+            "date": "2026-01-28",
+            "title": "Beautiful Chimp Face"
+          },
+          {
+            "number": 5,
+            "date": "2026-02-04",
+            "title": "Beautiful Billionaires"
+          },
+          {
+            "number": 6,
+            "date": "2026-02-11",
+            "title": "Beautiful Patient Zero"
+          },
+          {
+            "number": 7,
+            "date": "2026-02-18",
+            "title": "Beautiful Living Rooms"
+          },
+          {
+            "number": 8,
+            "date": "2026-02-25",
+            "title": "Beautiful Brothers"
+          },
+          {
+            "number": 9,
+            "date": "2026-02-25",
+            "title": "Beautiful Evolution"
+          },
+          {
+            "number": 10,
+            "date": "2026-03-04",
+            "title": "Beautiful Beauty Day"
+          },
+          {
+            "number": 11,
+            "date": "2026-03-04",
+            "title": "Beautiful Betrayal"
+          }
+        ]
+      }
+    ],
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T21:54:40.244Z"
+  },
+  {
+    "id": "tmdb-movie-1137888",
+    "title": "Человек с мешком",
+    "type": "movie",
+    "genres": [
+      "Боевик",
+      "Комедия",
+      "Семейный"
+    ],
+    "studios": [],
+    "description": "Когда волшебный мешок Санты крадут, он обращается за помощью к бывшему вору из своего списка непослушных.",
+    "poster": "assets/tmdb-movie-1137888-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1137888-still-1.jpg",
+      "assets/tmdb-movie-1137888-still-2.jpg"
+    ],
+    "releaseDate": "2026-12-02",
+    "rating": null,
+    "ratingSource": null,
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=PEVkJHLq4rQ",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1137888?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt16995302/",
+      "release": "https://www.imdb.com/title/tt16995302/releaseinfo/",
+      "poster": "https://images.metahub.space/poster/medium/tt16995302/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/PEVkJHLq4rQ/sd1.jpg",
+        "https://i.ytimg.com/vi/PEVkJHLq4rQ/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Prime Video"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T21:54:40.214Z"
+  },
+  {
+    "id": "tmdb-movie-1318447",
+    "title": "Вершина",
+    "type": "movie",
+    "genres": [
+      "Боевик",
+      "Триллер"
+    ],
+    "studios": [],
+    "description": "Альпинистка отправляется в австралийскую глушь, где встреча с незнакомцем превращает её поход в борьбу за выживание.",
+    "poster": "assets/tmdb-movie-1318447-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1318447-still-1.jpg",
+      "assets/tmdb-movie-1318447-still-2.jpg"
+    ],
+    "releaseDate": "2026-04-24",
+    "rating": 6.1,
+    "ratingSource": "IMDb",
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=kgv8jf_8dm0",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1318447?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt16431404/",
+      "release": "https://www.imdb.com/title/tt16431404/releaseinfo/",
+      "poster": "https://images.metahub.space/poster/medium/tt16431404/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/kgv8jf_8dm0/sd1.jpg",
+        "https://i.ytimg.com/vi/kgv8jf_8dm0/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Netflix"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T21:54:40.184Z"
+  },
+  {
+    "id": "tmdb-movie-1518204",
+    "title": "Аллен",
+    "type": "movie",
+    "genres": [
+      "Фантастика",
+      "Драма",
+      "Семейный"
+    ],
+    "studios": [],
+    "description": "Спустя двадцать лет после встречи с инопланетянином Пити снова видит своего старого друга и пытается понять, зачем тот вернулся.",
+    "poster": "assets/tmdb-movie-1518204-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1518204-still-1.jpg",
+      "assets/tmdb-movie-1518204-still-2.jpg"
+    ],
+    "releaseDate": "2026-11-12",
+    "rating": null,
+    "ratingSource": null,
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=P8G5Y25W3eA",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1518204?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt37675123/",
+      "release": "https://www.imdb.com/title/tt37675123/releaseinfo/",
+      "poster": "https://images.metahub.space/poster/medium/tt37675123/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/P8G5Y25W3eA/sd1.jpg",
+        "https://i.ytimg.com/vi/P8G5Y25W3eA/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Netflix"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T21:54:40.155Z"
+  },
+  {
+    "id": "tmdb-movie-1198746",
+    "title": "Над бездной",
+    "type": "movie",
+    "genres": [
+      "Боевик",
+      "Триллер",
+      "Фантастика"
+    ],
+    "studios": [],
+    "description": "Трое астронавтов переживают аварийный вход в атмосферу, но их капсула начинает тонуть в океане.",
+    "poster": "assets/tmdb-movie-1198746-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1198746-still-1.jpg",
+      "assets/tmdb-movie-1198746-still-2.jpg"
+    ],
+    "releaseDate": "2027-01-07",
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=uO4wsV7HEUY",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1198746?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt29634374/",
+      "release": "https://okko.tv/media/news/russkij-trejler-filma-nad-bezdnoj-sdelaj-glubokij-vdoh",
+      "poster": "https://live.metahub.space/poster/medium/tt29634374/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/uO4wsV7HEUY/sd1.jpg",
+        "https://i.ytimg.com/vi/uO4wsV7HEUY/sd2.jpg"
+      ]
+    },
+    "platforms": [
+      "Lionsgate"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-05",
+    "statusAddedAt": "2026-12-04T21:54:40.124Z"
+  },
+  {
     "id": "tmdb-tv-47450-s1",
     "title": "В пустыне смерти",
     "type": "series",
