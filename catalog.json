@@ -10,7 +10,7 @@
     ],
     "studios": [],
     "description": "Неуверенный в себе школьник проводит лето с дядей, который помогает ему набраться сил и научиться постоять за себя.",
-    "poster": "assets/tmdb-movie-1280115-poster.jpg",
+    "poster": "assets/tmdb-movie-1280115-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1280115-still-1.jpg",
       "assets/tmdb-movie-1280115-still-2.jpg"
@@ -24,7 +24,7 @@
       "tmdb": "https://www.themoviedb.org/movie/1280115?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt32213169/",
       "release": "https://www.imdb.com/title/tt32213169/releaseinfo/",
-      "poster": "https://images.metahub.space/poster/medium/tt32213169/img",
+      "poster": "https://images.metahub.space/poster/original/tt32213169/img",
       "gallery": [
         "https://i.ytimg.com/vi/R1ECMLrwDYQ/sd1.jpg",
         "https://i.ytimg.com/vi/R1ECMLrwDYQ/sd2.jpg"
@@ -48,7 +48,7 @@
     ],
     "studios": [],
     "description": "Полицейская под вымышленным именем внедряется в баскскую организацию ЭТА и годами живёт под прикрытием.",
-    "poster": "assets/tmdb-movie-1215185-poster.jpg",
+    "poster": "assets/tmdb-movie-1215185-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1215185-still-1.jpg",
       "assets/tmdb-movie-1215185-still-2.jpg"
@@ -62,7 +62,7 @@
       "tmdb": "https://www.themoviedb.org/movie/1215185?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt29270150/",
       "release": "https://tv.apple.com/ru/movie/агент-под-прикрытием/umc.cmc.vy0ms6p3iglf3qc3g6xaxqdu",
-      "poster": "https://images.metahub.space/poster/medium/tt29270150/img",
+      "poster": "https://images.metahub.space/poster/original/tt29270150/img",
       "gallery": [
         "https://i.ytimg.com/vi/PQ1W4xNxSMU/sd1.jpg",
         "https://i.ytimg.com/vi/PQ1W4xNxSMU/sd2.jpg"
@@ -86,7 +86,7 @@
     ],
     "studios": [],
     "description": "Сержант Хондо возглавляет отряд спецназа Лос-Анджелеса и пытается сохранить доверие района, в котором вырос.",
-    "poster": "assets/tmdb-tv-71790-s1-poster.jpg",
+    "poster": "assets/tmdb-tv-71790-s1-poster.webp",
     "gallery": [
       "assets/tmdb-tv-71790-s1-still-1.jpg",
       "assets/tmdb-tv-71790-s1-still-2.jpg"
@@ -100,7 +100,7 @@
       "tmdb": "https://www.themoviedb.org/tv/71790/season/1?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt6111130/",
       "release": "https://www.imdb.com/title/tt6111130/releaseinfo/",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/213/534003.jpg",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNmNjZDEyNzAtYTI3NS00YTAwLWJiZjEtNzNmOGFkNTQ2MWIzXkEyXkFqcGc@._V1_.jpg",
       "gallery": [
         "https://i.ytimg.com/vi/Zopy34r5lTY/sd1.jpg",
         "https://i.ytimg.com/vi/Zopy34r5lTY/sd2.jpg"
@@ -244,7 +244,7 @@
     ],
     "studios": [],
     "description": "После крушения вертолёта в Афганистане сержант спасает девочку и пытается вывести её в безопасное место.",
-    "poster": "assets/tmdb-movie-1076487-poster.jpg",
+    "poster": "assets/tmdb-movie-1076487-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1076487-still-1.jpg",
       "assets/tmdb-movie-1076487-still-2.jpg"
@@ -258,7 +258,7 @@
       "tmdb": "https://www.themoviedb.org/movie/1076487?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt16527824/",
       "release": "https://www.kinopoisk.ru/film/4786340/dates/",
-      "poster": "https://images.metahub.space/poster/medium/tt16527824/img",
+      "poster": "https://st.kp.yandex.net/images/film_big/4786340.jpg",
       "gallery": [
         "https://i.ytimg.com/vi/63rL3f2zl8Q/sd1.jpg",
         "https://i.ytimg.com/vi/63rL3f2zl8Q/sd2.jpg"
@@ -282,7 +282,7 @@
     ],
     "studios": [],
     "description": "Майлз Моралес пытается вернуться домой и спасти близких, пока конфликт между Человеками-пауками продолжается.",
-    "poster": "assets/tmdb-movie-911916-poster.jpg",
+    "poster": "assets/tmdb-movie-911916-poster.webp",
     "gallery": [
       "assets/tmdb-movie-911916-still-1.jpg",
       "assets/tmdb-movie-911916-still-2.jpg"
@@ -296,7 +296,7 @@
       "tmdb": "https://www.themoviedb.org/movie/911916?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt16360004/",
       "release": "https://www.youtube.com/watch?v=ngJNVurxa7Y",
-      "poster": "https://images.metahub.space/poster/medium/tt16360004/img",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYjkwOWViYzYtMDQzNi00N2U0LWIxYTktNWE2ZDYyM2FhN2M5XkEyXkFqcGc@._V1_.jpg",
       "gallery": [
         "https://i.ytimg.com/vi/ngJNVurxa7Y/sd1.jpg",
         "https://i.ytimg.com/vi/ngJNVurxa7Y/sd2.jpg"
@@ -318,7 +318,7 @@
     ],
     "studios": [],
     "description": "Узнав, что дочь не позвала его на свадьбу, Аркадий пытается изменить свою жизнь и восстановить их отношения. Российский кинопрокат отменён, новой даты премьеры пока нет.",
-    "poster": "assets/tmdb-movie-1480377-poster.jpg",
+    "poster": "assets/tmdb-movie-1480377-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1480377-still-1.jpg",
       "assets/tmdb-movie-1480377-still-2.jpg"
@@ -332,11 +332,12 @@
       "tmdb": "https://www.themoviedb.org/movie/1480377?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt36948785/",
       "release": "https://nsn.fm/amp/culture/film-skuf-s-blogerom-zubarevym-i-ne-vyidet-v-rossiiskii-prokat",
-      "poster": "https://live.metahub.space/poster/medium/tt36948785/img",
+      "poster": "https://kinotv.ru/upload/setka-editor/179/l43douyfrw3pr8cod2njw4bc1mfyjxi9.jpg",
       "gallery": [
         "https://i.ytimg.com/vi/LjZXcStSMx8/sd1.jpg",
         "https://i.ytimg.com/vi/LjZXcStSMx8/sd2.jpg"
-      ]
+      ],
+      "posterNote": "Прокатная афиша без отменённой даты выхода"
     },
     "platforms": [
       "HypeFilms"
@@ -356,7 +357,7 @@
     ],
     "studios": [],
     "description": "Шрэк и его семья возвращаются в новой истории вместе с Ослом и другими героями Далёкого-Далёкого королевства.",
-    "poster": "assets/tmdb-movie-421892-poster.jpg",
+    "poster": "assets/tmdb-movie-421892-poster.webp",
     "gallery": [
       "assets/tmdb-movie-421892-still-1.jpg",
       "assets/tmdb-movie-421892-still-2.jpg"
@@ -370,7 +371,7 @@
       "tmdb": "https://www.themoviedb.org/movie/421892?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt6113186/",
       "release": "https://www.youtube.com/watch?v=Swiz1XyfhcI",
-      "poster": "https://images.metahub.space/poster/medium/tt6113186/img",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNmNkNmRkNDAtOTMzNC00MWYzLWJhNjMtYjNkZTNjODVhOTg2XkEyXkFqcGc@._V1_.jpg",
       "gallery": [
         "https://i.ytimg.com/vi/Swiz1XyfhcI/sd1.jpg",
         "https://i.ytimg.com/vi/Swiz1XyfhcI/sd2.jpg"
@@ -392,7 +393,7 @@
     ],
     "studios": [],
     "description": "Накануне Рождества мужчина приходит в полицию с признанием в убийствах, которое неожиданно раскрывает связь с закрытым делом.",
-    "poster": "assets/tmdb-movie-1623160-poster.jpg",
+    "poster": "assets/tmdb-movie-1623160-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1623160-still-1.jpg",
       "assets/tmdb-movie-1623160-still-2.jpg"
@@ -406,7 +407,7 @@
       "tmdb": "https://www.themoviedb.org/movie/1623160?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt38973703/",
       "release": "https://about.netflix.com/en/news/netflix-drops-the-trailer-and-new-images-for-this-christmas-thriller-proxies",
-      "poster": "https://live.metahub.space/poster/medium/tt38973703/img",
+      "poster": "https://m.media-amazon.com/images/M/MV5BODg2OWExMmItNzJlNi00ZjJkLTljYmYtMGMyNGM0OWI3NmRmXkEyXkFqcGc@._V1_.jpg",
       "gallery": [
         "https://i.ytimg.com/vi/drVqSxPSa6w/sd1.jpg",
         "https://i.ytimg.com/vi/drVqSxPSa6w/sd2.jpg"
@@ -428,7 +429,7 @@
     ],
     "studios": [],
     "description": "Друзья возвращаются в родной город на встречу выпускников и вспоминают, какими были в школе.",
-    "poster": "assets/tmdb-movie-71552-poster.jpg",
+    "poster": "assets/tmdb-movie-71552-poster.webp",
     "gallery": [
       "assets/tmdb-movie-71552-still-1.jpg",
       "assets/tmdb-movie-71552-still-2.jpg"
@@ -442,7 +443,7 @@
       "tmdb": "https://www.themoviedb.org/movie/71552?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt1605630/",
       "release": "https://www.imdb.com/title/tt1605630/releaseinfo/",
-      "poster": "https://images.metahub.space/poster/medium/tt1605630/img",
+      "poster": "https://images.metahub.space/poster/original/tt1605630/img",
       "gallery": [
         "https://i.ytimg.com/vi/fVkBlwcvl2c/sd1.jpg",
         "https://i.ytimg.com/vi/fVkBlwcvl2c/sd2.jpg"
@@ -464,7 +465,7 @@
     ],
     "studios": [],
     "description": "Джим и Мишель готовятся к свадьбе, а их друзья вмешиваются в приготовления.",
-    "poster": "assets/tmdb-movie-8273-poster.jpg",
+    "poster": "assets/tmdb-movie-8273-poster.webp",
     "gallery": [
       "assets/tmdb-movie-8273-still-1.jpg",
       "assets/tmdb-movie-8273-still-2.jpg"
@@ -478,7 +479,7 @@
       "tmdb": "https://www.themoviedb.org/movie/8273?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt0328828/",
       "release": "https://www.imdb.com/title/tt0328828/releaseinfo/",
-      "poster": "https://images.metahub.space/poster/medium/tt0328828/img",
+      "poster": "https://images.metahub.space/poster/original/tt0328828/img",
       "gallery": [
         "https://i.ytimg.com/vi/idEa4VrYSbw/sd1.jpg",
         "https://i.ytimg.com/vi/idEa4VrYSbw/sd2.jpg"
@@ -500,7 +501,7 @@
     ],
     "studios": [],
     "description": "После первого курса друзья снимают дом у озера, чтобы провести лето вместе.",
-    "poster": "assets/tmdb-movie-2770-poster.jpg",
+    "poster": "assets/tmdb-movie-2770-poster.webp",
     "gallery": [
       "assets/tmdb-movie-2770-still-1.jpg",
       "assets/tmdb-movie-2770-still-2.jpg"
@@ -514,7 +515,7 @@
       "tmdb": "https://www.themoviedb.org/movie/2770?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt0252866/",
       "release": "https://www.imdb.com/title/tt0252866/releaseinfo/",
-      "poster": "https://images.metahub.space/poster/medium/tt0252866/img",
+      "poster": "https://images.metahub.space/poster/original/tt0252866/img",
       "gallery": [
         "https://i.ytimg.com/vi/cSGvEfL0qRM/hq1.jpg",
         "https://i.ytimg.com/vi/cSGvEfL0qRM/hq2.jpg"
@@ -536,7 +537,7 @@
     ],
     "studios": [],
     "description": "Четверо школьных друзей заключают пакт и пытаются выполнить его до выпускного вечера.",
-    "poster": "assets/tmdb-movie-2105-poster.jpg",
+    "poster": "assets/tmdb-movie-2105-poster.webp",
     "gallery": [
       "assets/tmdb-movie-2105-still-1.jpg",
       "assets/tmdb-movie-2105-still-2.jpg"
@@ -550,7 +551,7 @@
       "tmdb": "https://www.themoviedb.org/movie/2105?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt0163651/",
       "release": "https://www.imdb.com/title/tt0163651/releaseinfo/",
-      "poster": "https://images.metahub.space/poster/medium/tt0163651/img",
+      "poster": "https://images.metahub.space/poster/original/tt0163651/img",
       "gallery": [
         "https://i.ytimg.com/vi/iUZ3Yxok6N8/sd1.jpg",
         "https://i.ytimg.com/vi/iUZ3Yxok6N8/sd2.jpg"
@@ -574,7 +575,7 @@
     ],
     "studios": [],
     "description": "Когда голливудской звезде угрожают публикацией компромата, актёр пытается разобраться с последствиями старых поступков.",
-    "poster": "assets/tmdb-movie-1049471-poster.jpg",
+    "poster": "assets/tmdb-movie-1049471-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1049471-still-1.jpg",
       "assets/tmdb-movie-1049471-still-2.jpg"
@@ -588,7 +589,7 @@
       "tmdb": "https://www.themoviedb.org/movie/1049471?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt23724682/",
       "release": "https://www.imdb.com/title/tt23724682/releaseinfo/",
-      "poster": "https://images.metahub.space/poster/medium/tt23724682/img",
+      "poster": "https://images.metahub.space/poster/original/tt23724682/img",
       "gallery": [
         "https://i.ytimg.com/vi/NQQqInahTAM/sd1.jpg",
         "https://i.ytimg.com/vi/NQQqInahTAM/sd2.jpg"
@@ -611,7 +612,7 @@
     ],
     "studios": [],
     "description": "Водитель преступной группы везёт пассажира на встречу с боссом и понимает, что того ждёт расправа.",
-    "poster": "assets/tmdb-movie-1059126-poster.jpg",
+    "poster": "assets/tmdb-movie-1059126-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1059126-still-1.jpg",
       "assets/tmdb-movie-1059126-still-2.jpg"
@@ -625,7 +626,7 @@
       "tmdb": "https://www.themoviedb.org/movie/1059126?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt24131660/",
       "release": "https://paradisegroup.ru/catalog/2378",
-      "poster": "https://images.metahub.space/poster/medium/tt24131660/img",
+      "poster": "https://images.metahub.space/poster/original/tt24131660/img",
       "gallery": [
         "https://i.ytimg.com/vi/vV53HYs1dFE/sd1.jpg",
         "https://i.ytimg.com/vi/vV53HYs1dFE/sd2.jpg"
@@ -649,7 +650,7 @@
     ],
     "studios": [],
     "description": "Опытному киллеру поручают обучить преемника, но новое задание заставляет их действовать заодно.",
-    "poster": "assets/tmdb-movie-1077782-poster.jpg",
+    "poster": "assets/tmdb-movie-1077782-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1077782-still-1.jpg",
       "assets/tmdb-movie-1077782-still-2.jpg"
@@ -663,7 +664,7 @@
       "tmdb": "https://www.themoviedb.org/movie/1077782?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt26442053/",
       "release": "https://www.imdb.com/title/tt26442053/releaseinfo/",
-      "poster": "https://images.metahub.space/poster/medium/tt26442053/img",
+      "poster": "https://images.metahub.space/poster/original/tt26442053/img",
       "gallery": [
         "https://i.ytimg.com/vi/vAGp4TkTbAE/sd1.jpg",
         "https://i.ytimg.com/vi/vAGp4TkTbAE/sd2.jpg"
@@ -686,7 +687,7 @@
     ],
     "studios": [],
     "description": "Разоблачённая агентка перекладывает своё прикрытие на ничего не подозревающего отца-одиночку, а затем пытается спасти его.",
-    "poster": "assets/tmdb-movie-1472837-poster.jpg",
+    "poster": "assets/tmdb-movie-1472837-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1472837-still-1.jpg",
       "assets/tmdb-movie-1472837-still-2.jpg"
@@ -704,7 +705,8 @@
       "gallery": [
         "https://i.ytimg.com/vi/VYkCfiy0hNk/sd1.jpg",
         "https://i.ytimg.com/vi/VYkCfiy0hNk/sd2.jpg"
-      ]
+      ],
+      "posterNote": "Обложка на основе промоматериала The Avenue"
     },
     "platforms": [
       "The Avenue"
@@ -724,7 +726,7 @@
     ],
     "studios": [],
     "description": "История отношений Джона Кеннеди-младшего и Кэролин Бессетт, которые пытаются сохранить личную жизнь под пристальным вниманием прессы.",
-    "poster": "assets/tmdb-tv-131142-s1-poster.jpg",
+    "poster": "assets/tmdb-tv-131142-s1-poster.webp",
     "gallery": [
       "assets/tmdb-tv-131142-s1-still-1.jpg",
       "assets/tmdb-tv-131142-s1-still-2.jpg"
@@ -738,7 +740,7 @@
       "tmdb": "https://www.themoviedb.org/tv/131142/season/1?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt15232564/",
       "release": "https://www.fxnetworks.com/shows/love-story",
-      "poster": "https://images.metahub.space/poster/medium/tt15232564/img",
+      "poster": "https://images.metahub.space/poster/original/tt15232564/img",
       "gallery": [
         "https://i.ytimg.com/vi/Gw2RakWShdE/sd1.jpg",
         "https://i.ytimg.com/vi/Gw2RakWShdE/sd2.jpg"
@@ -817,7 +819,7 @@
     ],
     "studios": [],
     "description": "Выйдя из тюрьмы, взломщик пытается наладить отношения с семьёй, но прошлое возвращает его к прежнему ремеслу.",
-    "poster": "assets/tmdb-movie-1075519-poster.jpg",
+    "poster": "assets/tmdb-movie-1075519-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1075519-still-1.jpg",
       "assets/tmdb-movie-1075519-still-2.jpg"
@@ -831,7 +833,7 @@
       "tmdb": "https://www.themoviedb.org/movie/1075519?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt15829724/",
       "release": "https://www.imdb.com/title/tt15829724/releaseinfo/",
-      "poster": "https://images.metahub.space/poster/medium/tt15829724/img",
+      "poster": "https://images.metahub.space/poster/original/tt15829724/img",
       "gallery": [
         "https://i.ytimg.com/vi/tfAg2ylTqPo/sd1.jpg",
         "https://i.ytimg.com/vi/tfAg2ylTqPo/sd2.jpg"
@@ -854,7 +856,7 @@
     ],
     "studios": [],
     "description": "Александр Шмидт стремится расширить влияние и становится мишенью международного картеля.",
-    "poster": "assets/tmdb-movie-1526018-poster.jpg",
+    "poster": "assets/tmdb-movie-1526018-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1526018-still-1.jpg",
       "assets/tmdb-movie-1526018-still-2.jpg"
@@ -868,7 +870,7 @@
       "tmdb": "https://www.themoviedb.org/movie/1526018?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt37565810/",
       "release": "https://www.kinopoisk.ru/film/8426540/",
-      "poster": "https://live.metahub.space/poster/medium/tt37565810/img",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNjRiYjVmMmMtNjU5Yy00NDg2LWIxMTItZmM0NGE0MzBiNTJiXkEyXkFqcGc@._V1_.jpg",
       "gallery": [
         "https://i.ytimg.com/vi/pCxlbEFODMA/sd1.jpg",
         "https://i.ytimg.com/vi/pCxlbEFODMA/sd2.jpg"
@@ -890,7 +892,7 @@
     ],
     "studios": [],
     "description": "Джон Таггл попадает в НФЛ последним номером драфта и получает шанс проявить себя в команде Билла Парселлса.",
-    "poster": "assets/tmdb-movie-1372443-poster.jpg",
+    "poster": "assets/tmdb-movie-1372443-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1372443-still-1.jpg",
       "assets/tmdb-movie-1372443-still-2.jpg"
@@ -904,7 +906,7 @@
       "tmdb": "https://www.themoviedb.org/movie/1372443?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt30093348/",
       "release": "https://www.youtube.com/watch?v=5DddMUVQ5xQ",
-      "poster": "https://live.metahub.space/poster/medium/tt30093348/img",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNmFhNTIyYzAtYzJlMS00Y2Y1LTg3NjEtNTdiNzhmYTk5YzQyXkEyXkFqcGc@._V1_.jpg",
       "gallery": [
         "https://i.ytimg.com/vi/5DddMUVQ5xQ/sd1.jpg",
         "https://i.ytimg.com/vi/5DddMUVQ5xQ/sd2.jpg"
@@ -928,7 +930,7 @@
     ],
     "studios": [],
     "description": "Когда бывшая поп-звезда превращает его песню в хит, свадебный певец пытается добиться признания авторства.",
-    "poster": "assets/tmdb-movie-1284016-poster.jpg",
+    "poster": "assets/tmdb-movie-1284016-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1284016-still-1.jpg",
       "assets/tmdb-movie-1284016-still-2.jpg"
@@ -942,7 +944,7 @@
       "tmdb": "https://www.themoviedb.org/movie/1284016?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt32267691/",
       "release": "https://www.youtube.com/watch?v=j5Ik7JgMwRc",
-      "poster": "https://images.metahub.space/poster/medium/tt32267691/img",
+      "poster": "https://images.metahub.space/poster/original/tt32267691/img",
       "gallery": [
         "https://i.ytimg.com/vi/j5Ik7JgMwRc/sd1.jpg",
         "https://i.ytimg.com/vi/j5Ik7JgMwRc/sd2.jpg"
@@ -965,7 +967,7 @@
     ],
     "studios": [],
     "description": "Учительница из благополучного экогорода встречает парня из мира за его стенами, и привычный порядок начинает рушиться.",
-    "poster": "assets/tmdb-tv-157769-s1-poster.jpg",
+    "poster": "assets/tmdb-tv-157769-s1-poster.webp",
     "gallery": [
       "assets/tmdb-tv-157769-s1-still-1.jpg",
       "assets/tmdb-tv-157769-s1-still-2.jpg"
@@ -979,7 +981,7 @@
       "tmdb": "https://www.themoviedb.org/tv/157769/season/1?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt15474794/",
       "release": "https://start.ru/watch/dva-holma/trailers",
-      "poster": "https://live.metahub.space/poster/medium/tt15474794/img",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNzZmNzcxOGEtYjNjZC00ZTM3LThhM2EtY2NhZmRlODJhNDNhXkEyXkFqcGc@._V1_.jpg",
       "gallery": [
         "https://i.ytimg.com/vi/EjcetAXcSf8/sd1.jpg",
         "https://i.ytimg.com/vi/EjcetAXcSf8/sd2.jpg"
@@ -1077,7 +1079,7 @@
     ],
     "studios": [],
     "description": "Нефтяной магнат пытается доказать, что может спасти мир от катастрофы, которую сам помог спровоцировать.",
-    "poster": "assets/tmdb-movie-1248832-poster.jpg",
+    "poster": "assets/tmdb-movie-1248832-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1248832-still-1.jpg",
       "assets/tmdb-movie-1248832-still-2.jpg"
@@ -1091,7 +1093,7 @@
       "tmdb": "https://www.themoviedb.org/movie/1248832?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt31450459/",
       "release": "https://www.imdb.com/title/tt31450459/releaseinfo/",
-      "poster": "https://images.metahub.space/poster/medium/tt31450459/img",
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2E0YTg1M2YtOGQyYi00NDFkLTk3NzUtYmEyNTZhYThhZDQ0XkEyXkFqcGc@._V1_.jpg",
       "gallery": [
         "https://i.ytimg.com/vi/qORTe1wW3Wg/sd1.jpg",
         "https://i.ytimg.com/vi/qORTe1wW3Wg/sd2.jpg"
@@ -1113,7 +1115,7 @@
     ],
     "studios": [],
     "description": "Молодой сотрудник инвестиционной компании на Уолл-стрит придумывает способ разбогатеть и обойти конкурентов.",
-    "poster": "assets/tmdb-movie-1037925-poster.jpg",
+    "poster": "assets/tmdb-movie-1037925-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1037925-still-1.jpg",
       "assets/tmdb-movie-1037925-still-2.jpg"
@@ -1127,7 +1129,7 @@
       "tmdb": "https://www.themoviedb.org/movie/1037925?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt18950566/",
       "release": "https://www.kinopoisk.ru/premiere/ru/2026/company/363/",
-      "poster": "https://images.metahub.space/poster/medium/tt18950566/img",
+      "poster": "https://images.metahub.space/poster/original/tt18950566/img",
       "gallery": [
         "https://i.ytimg.com/vi/Es_b5lWSQUM/sd1.jpg",
         "https://i.ytimg.com/vi/Es_b5lWSQUM/sd2.jpg"
@@ -1150,7 +1152,7 @@
     ],
     "studios": [],
     "description": "Актёры и начинающий продюсер пытаются найти своё место в Голливуде на переходе от немого кино к звуковому.",
-    "poster": "assets/tmdb-movie-615777-poster.jpg",
+    "poster": "assets/tmdb-movie-615777-poster.webp",
     "gallery": [
       "assets/tmdb-movie-615777-still-1.jpg",
       "assets/tmdb-movie-615777-still-2.jpg"
@@ -1164,7 +1166,7 @@
       "tmdb": "https://www.themoviedb.org/movie/615777?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt10640346/",
       "release": "https://www.imdb.com/title/tt10640346/releaseinfo/",
-      "poster": "https://images.metahub.space/poster/medium/tt10640346/img",
+      "poster": "https://images.metahub.space/poster/original/tt10640346/img",
       "gallery": [
         "https://i.ytimg.com/vi/5muQK7CuFtY/sd1.jpg",
         "https://i.ytimg.com/vi/5muQK7CuFtY/sd2.jpg"
@@ -1187,7 +1189,7 @@
     ],
     "studios": [],
     "description": "Бывший морпех приезжает в Панаму для сделки по продаже оружия и оказывается между преступниками и спецслужбами.",
-    "poster": "assets/tmdb-movie-628878-poster.jpg",
+    "poster": "assets/tmdb-movie-628878-poster.webp",
     "gallery": [
       "assets/tmdb-movie-628878-still-1.jpg",
       "assets/tmdb-movie-628878-still-2.jpg"
@@ -1201,7 +1203,7 @@
       "tmdb": "https://www.themoviedb.org/movie/628878?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt4029412/",
       "release": "https://www.imdb.com/title/tt4029412/releaseinfo/",
-      "poster": "https://images.metahub.space/poster/medium/tt4029412/img",
+      "poster": "https://images.metahub.space/poster/original/tt4029412/img",
       "gallery": [
         "https://i.ytimg.com/vi/Gbdm7vcPdwI/sd1.jpg",
         "https://i.ytimg.com/vi/Gbdm7vcPdwI/sd2.jpg"
@@ -1224,7 +1226,7 @@
     ],
     "studios": [],
     "description": "Одинокий миллионер платит незнакомой семье, чтобы провести Рождество в доме своего детства.",
-    "poster": "assets/tmdb-movie-15566-poster.jpg",
+    "poster": "assets/tmdb-movie-15566-poster.webp",
     "gallery": [
       "assets/tmdb-movie-15566-still-1.jpg",
       "assets/tmdb-movie-15566-still-2.jpg"
@@ -1238,7 +1240,7 @@
       "tmdb": "https://www.themoviedb.org/movie/15566?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt0252028/",
       "release": "https://www.imdb.com/title/tt0252028/releaseinfo/",
-      "poster": "https://images.metahub.space/poster/medium/tt0252028/img",
+      "poster": "https://images.metahub.space/poster/original/tt0252028/img",
       "gallery": [
         "https://i.ytimg.com/vi/3zh29pEpSDg/sd1.jpg",
         "https://i.ytimg.com/vi/3zh29pEpSDg/sd2.jpg"
@@ -1262,7 +1264,7 @@
     ],
     "studios": [],
     "description": "Овдовевший Гэри знакомится с Мэри, которая скрывает причину, по которой не может позволить себе сблизиться с ним и его дочерью.",
-    "poster": "assets/tmdb-tv-136738-s1-poster.jpg",
+    "poster": "assets/tmdb-tv-136738-s1-poster.webp",
     "gallery": [
       "assets/tmdb-tv-136738-s1-still-1.jpg",
       "assets/tmdb-tv-136738-s1-still-2.jpg"
@@ -1276,7 +1278,7 @@
       "tmdb": "https://www.themoviedb.org/tv/136738/season/1?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt14452228/",
       "release": "https://www.imdb.com/title/tt14452228/releaseinfo/",
-      "poster": "https://images.metahub.space/poster/medium/tt14452228/img",
+      "poster": "https://images.metahub.space/poster/original/tt14452228/img",
       "gallery": [
         "https://i.ytimg.com/vi/jROlroymMgE/sd1.jpg",
         "https://i.ytimg.com/vi/jROlroymMgE/sd2.jpg"
@@ -1339,7 +1341,7 @@
     ],
     "studios": [],
     "description": "В третьем сезоне история семьи Мэйфейр переносится в Сейлем, где героиням предстоит столкнуться с местным ковеном.",
-    "poster": "assets/tmdb-tv-207863-s3-poster.jpg",
+    "poster": "assets/tmdb-tv-207863-s3-poster.webp",
     "gallery": [
       "assets/tmdb-tv-207863-s3-still-1.jpg",
       "assets/tmdb-tv-207863-s3-still-2.jpg"
@@ -1353,7 +1355,7 @@
       "tmdb": "https://www.themoviedb.org/tv/207863/season/3?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt15428778/",
       "release": "https://okko.tv/media/news/treiler-tretego-sezona-meifeirskikh-vedm-20-11-2026",
-      "poster": "https://images.metahub.space/poster/medium/tt15428778/img",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMzliNjI5YWYtODAwYS00ZjEyLWEyZmQtYTc2NjhiMTU5NGY5XkEyXkFqcGc@._V1_.jpg",
       "gallery": [
         "https://i.ytimg.com/vi/NLbrYUlMdhc/sd1.jpg",
         "https://i.ytimg.com/vi/NLbrYUlMdhc/sd2.jpg"
@@ -1391,7 +1393,7 @@
     ],
     "studios": [],
     "description": "Бывший воин вспоминает, как Артур вернулся в разобщённую Британию и попытался объединить её.",
-    "poster": "assets/tmdb-tv-99737-s1-poster.jpg",
+    "poster": "assets/tmdb-tv-99737-s1-poster.webp",
     "gallery": [
       "assets/tmdb-tv-99737-s1-still-1.jpg",
       "assets/tmdb-tv-99737-s1-still-2.jpg"
@@ -1488,7 +1490,7 @@
     ],
     "studios": [],
     "description": "Новое поколение пилотов объединяет гигантские машины в Вольтрона, чтобы дать отпор общему врагу.",
-    "poster": "assets/tmdb-movie-953295-poster.jpg",
+    "poster": "assets/tmdb-movie-953295-poster.webp",
     "gallery": [
       "assets/tmdb-movie-953295-still-1.jpg",
       "assets/tmdb-movie-953295-still-2.jpg"
@@ -1502,7 +1504,7 @@
       "tmdb": "https://www.themoviedb.org/movie/953295?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt0472429/",
       "release": "https://www.youtube.com/watch?v=jQtm7THrP_M",
-      "poster": "https://live.metahub.space/poster/medium/tt0472429/img",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMDkyOTIxN2YtODcxNi00ODczLThjOTctZmM4ZGE2MWNmNDg2XkEyXkFqcGc@._V1_.jpg",
       "gallery": [
         "https://i.ytimg.com/vi/jQtm7THrP_M/sd1.jpg",
         "https://i.ytimg.com/vi/jQtm7THrP_M/sd2.jpg"
@@ -1526,7 +1528,7 @@
     ],
     "studios": [],
     "description": "Писательница берётся закончить книги известной коллеги и находит в её доме рукопись с тревожными семейными признаниями.",
-    "poster": "assets/tmdb-movie-1283515-poster.jpg",
+    "poster": "assets/tmdb-movie-1283515-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1283515-still-1.jpg",
       "assets/tmdb-movie-1283515-still-2.jpg"
@@ -1540,7 +1542,7 @@
       "tmdb": "https://www.themoviedb.org/movie/1283515?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt32261958/",
       "release": "https://www.kinometro.ru/release/card/id/57391",
-      "poster": "https://images.metahub.space/poster/medium/tt32261958/img",
+      "poster": "https://st.kp.yandex.net/images/film_big/6789621.jpg",
       "gallery": [
         "https://i.ytimg.com/vi/xdPMKhjMSFs/sd1.jpg",
         "https://i.ytimg.com/vi/xdPMKhjMSFs/sd2.jpg"
@@ -1564,7 +1566,7 @@
     ],
     "studios": [],
     "description": "История Тенцинга Норгея, шерпа и альпиниста, который вместе с Эдмундом Хиллари первым поднялся на Эверест.",
-    "poster": "assets/tmdb-movie-1288069-poster.jpg",
+    "poster": "assets/tmdb-movie-1288069-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1288069-still-1.jpg",
       "assets/tmdb-movie-1288069-still-2.jpg"
@@ -1578,7 +1580,7 @@
       "tmdb": "https://www.themoviedb.org/movie/1288069?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt6262770/",
       "release": "https://www.imdb.com/title/tt6262770/releaseinfo/",
-      "poster": "https://images.metahub.space/poster/medium/tt6262770/img",
+      "poster": "https://images.metahub.space/poster/original/tt6262770/img",
       "gallery": [
         "https://i.ytimg.com/vi/KkYCY5YR12U/sd1.jpg",
         "https://i.ytimg.com/vi/KkYCY5YR12U/sd2.jpg"
@@ -1602,7 +1604,7 @@
     ],
     "studios": [],
     "description": "Тихая и неприметная Рианнон теряет контроль над собой, и окружающие впервые замечают, на что она способна.",
-    "poster": "assets/tmdb-tv-218347-s1-poster.jpg",
+    "poster": "assets/tmdb-tv-218347-s1-poster.webp",
     "gallery": [
       "assets/tmdb-tv-218347-s1-still-1.jpg",
       "assets/tmdb-tv-218347-s1-still-2.jpg"
@@ -1679,7 +1681,7 @@
     ],
     "studios": [],
     "description": "Во втором сезоне команда голливудской киностудии продолжает искать баланс между амбициями авторов и требованиями бизнеса.",
-    "poster": "assets/tmdb-tv-247767-s2-poster.jpg",
+    "poster": "assets/tmdb-tv-247767-s2-poster.webp",
     "gallery": [
       "assets/tmdb-tv-247767-s2-still-1.jpg",
       "assets/tmdb-tv-247767-s2-still-2.jpg"
@@ -1693,12 +1695,13 @@
       "tmdb": "https://www.themoviedb.org/tv/247767/season/2?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt23649128/",
       "release": "https://www.youtube.com/watch?v=1KooqnG5C00",
-      "poster": "https://images.metahub.space/poster/medium/tt23649128/img",
+      "poster": "https://www.apple.com/tv-pr/shows-and-films/t/the-studio/images/season-02/show-home-graphic-header/key-art-01/16x9/Apple_TV_The_Studio_key_art_graphic_header_16_9_show_home.jpg.large_2x.jpg",
       "gallery": [
         "https://i.ytimg.com/vi/1KooqnG5C00/sd1.jpg",
         "https://i.ytimg.com/vi/1KooqnG5C00/sd2.jpg"
       ],
-      "seasons": "https://www.themoviedb.org/tv/247767/seasons"
+      "seasons": "https://www.themoviedb.org/tv/247767/seasons",
+      "posterNote": "Обложка на основе официального промокадра второго сезона Apple TV"
     },
     "platforms": [
       "Apple TV"
@@ -1777,7 +1780,7 @@
     ],
     "studios": [],
     "description": "Одиночка сталкивается с тайнами своего прошлого и оказывается втянут в опасное путешествие по галактике.",
-    "poster": "assets/tmdb-movie-1417668-poster.jpg",
+    "poster": "assets/tmdb-movie-1417668-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1417668-still-1.jpg",
       "assets/tmdb-movie-1417668-still-2.jpg"
@@ -1791,7 +1794,7 @@
       "tmdb": "https://www.themoviedb.org/movie/1417668?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt28069611/",
       "release": "https://www.youtube.com/watch?v=-2--8j4JRcI",
-      "poster": "https://live.metahub.space/poster/medium/tt28069611/img",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYzI1NjRkNmUtZjNlZi00MzNiLTkwNzItYTJkM2FjYmE4OGFlXkEyXkFqcGc@._V1_.jpg",
       "gallery": [
         "https://i.ytimg.com/vi/-2--8j4JRcI/sd1.jpg",
         "https://i.ytimg.com/vi/-2--8j4JRcI/sd2.jpg"
@@ -1816,7 +1819,7 @@
     ],
     "studios": [],
     "description": "Работник аттракциона ужасов приходит в себя рядом с телами коллег и пытается восстановить события ночи, пока его разыскивает полиция.",
-    "poster": "assets/tmdb-movie-1442761-poster.jpg",
+    "poster": "assets/tmdb-movie-1442761-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1442761-still-1.jpg",
       "assets/tmdb-movie-1442761-still-2.jpg"
@@ -1830,7 +1833,7 @@
       "tmdb": "https://www.themoviedb.org/movie/1442761?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt37360759/",
       "release": "https://www.kinometro.ru/release/card/id/57434",
-      "poster": "https://live.metahub.space/poster/medium/tt37360759/img",
+      "poster": "https://st.kp.yandex.net/images/film_big/8883817.jpg",
       "gallery": [
         "https://i.ytimg.com/vi/XsReYk7AqPg/sd1.jpg",
         "https://i.ytimg.com/vi/XsReYk7AqPg/sd2.jpg"
@@ -1855,7 +1858,7 @@
     ],
     "studios": [],
     "description": "Три женщины бегут из ночного клуба, а хозяин и его подручные отправляются за ними в погоню.",
-    "poster": "assets/tmdb-tv-117023-s1-poster.jpg",
+    "poster": "assets/tmdb-tv-117023-s1-poster.webp",
     "gallery": [
       "assets/tmdb-tv-117023-s1-still-1.jpg",
       "assets/tmdb-tv-117023-s1-still-2.jpg"
@@ -1869,7 +1872,7 @@
       "tmdb": "https://www.themoviedb.org/tv/117023/season/1?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt8690776/",
       "release": "https://www.imdb.com/title/tt8690776/releaseinfo/",
-      "poster": "https://images.metahub.space/poster/medium/tt8690776/img",
+      "poster": "https://es.web.img3.acsta.net/pictures/21/03/12/14/02/4863679.jpg",
       "gallery": [
         "https://i.ytimg.com/vi/8hMlEHK3Y3Q/sd1.jpg",
         "https://i.ytimg.com/vi/8hMlEHK3Y3Q/sd2.jpg"
@@ -1942,7 +1945,7 @@
     ],
     "studios": [],
     "description": "Когда дочь бывшего ковбоя похищают ради выкупа, он отправляется на её поиски вместе с её собакой.",
-    "poster": "assets/tmdb-movie-1425472-poster.jpg",
+    "poster": "assets/tmdb-movie-1425472-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1425472-still-1.jpg",
       "assets/tmdb-movie-1425472-still-2.jpg"
@@ -1956,7 +1959,7 @@
       "tmdb": "https://www.themoviedb.org/movie/1425472?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt35606013/",
       "release": "https://www.youtube.com/watch?v=nzNYomSd5Ls",
-      "poster": "https://live.metahub.space/poster/medium/tt35606013/img",
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2I5MWI4ODAtNmZlOS00MWY4LWFiYjktZWFlNTMwMjhjOGRjXkEyXkFqcGc@._V1_.jpg",
       "gallery": [
         "https://i.ytimg.com/vi/nzNYomSd5Ls/sd1.jpg",
         "https://i.ytimg.com/vi/nzNYomSd5Ls/sd2.jpg"
@@ -1979,7 +1982,7 @@
     ],
     "studios": [],
     "description": "Банковский охранник, кассир и опытный вор оказываются втянуты в аферу, где каждый ведёт собственную игру.",
-    "poster": "assets/tmdb-movie-701244-poster.jpg",
+    "poster": "assets/tmdb-movie-701244-poster.webp",
     "gallery": [
       "assets/tmdb-movie-701244-still-1.jpg",
       "assets/tmdb-movie-701244-still-2.jpg"
@@ -1993,7 +1996,7 @@
       "tmdb": "https://www.themoviedb.org/movie/701244?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt12455636/",
       "release": "https://www.youtube.com/watch?v=a3DvMRnQBbQ",
-      "poster": "https://live.metahub.space/poster/medium/tt12455636/img",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYTYwYjFhYmMtMDc0OS00M2JiLTkxYzMtNWI3Yzg0NTdhZGU5XkEyXkFqcGc@._V1_.jpg",
       "gallery": [
         "https://i.ytimg.com/vi/a3DvMRnQBbQ/sd1.jpg",
         "https://i.ytimg.com/vi/a3DvMRnQBbQ/sd2.jpg"
@@ -2015,7 +2018,7 @@
     ],
     "studios": [],
     "description": "Молодая балерина приезжает в Париж и знакомится с загадочным музыкантом, пока в театре происходит череда необъяснимых событий.",
-    "poster": "assets/tmdb-movie-1430841-poster.jpg",
+    "poster": "assets/tmdb-movie-1430841-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1430841-still-1.jpg",
       "assets/tmdb-movie-1430841-still-2.jpg"
@@ -2029,7 +2032,7 @@
       "tmdb": "https://www.themoviedb.org/movie/1430841?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt37740990/",
       "release": "https://www.kinopoisk.ru/film/10193505/",
-      "poster": "https://live.metahub.space/poster/medium/tt37740990/img",
+      "poster": "https://resizer.mail.ru/p/80ca2129-6da1-5000-b3d0-f5fcfe6975c8/AQACL1TWyYCd2Xl_KaUoQqrZue2EkCIG7f1NKKddhOPEcCuHuG8iWciw5SavuCUuSRGeA1uh4KiIJrLEYnLhYg9YV1k.jpg",
       "gallery": [
         "https://i.ytimg.com/vi/PVNcAS5PXd8/sd1.jpg",
         "https://i.ytimg.com/vi/PVNcAS5PXd8/sd2.jpg"
@@ -2052,7 +2055,7 @@
     ],
     "studios": [],
     "description": "Расследование выводит героев на след кибертеррориста, а цифровые улики заставляют их усомниться в том, чему они доверяют.",
-    "poster": "assets/tmdb-movie-1397972-poster.jpg",
+    "poster": "assets/tmdb-movie-1397972-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1397972-still-1.jpg",
       "assets/tmdb-movie-1397972-still-2.jpg"
@@ -2066,7 +2069,7 @@
       "tmdb": "https://www.themoviedb.org/movie/1397972?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt34900169/",
       "release": "https://www.imax.com/movie/panic-carefully",
-      "poster": "https://live.metahub.space/poster/medium/tt34900169/img",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYTMzNmZiYmMtZTY4Zi00NjFiLWJkYzEtODZjY2Q2NGVlZTkxXkEyXkFqcGc@._V1_.jpg",
       "gallery": [
         "https://i.ytimg.com/vi/sjLK-uc_axg/sd1.jpg",
         "https://i.ytimg.com/vi/sjLK-uc_axg/sd2.jpg"
@@ -2089,7 +2092,7 @@
     ],
     "studios": [],
     "description": "Ветеран, которого обвиняют в преступлении, уходит от полиции на спортивном автомобиле. За погоней следит вся страна.",
-    "poster": "assets/tmdb-movie-1294189-poster.jpg",
+    "poster": "assets/tmdb-movie-1294189-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1294189-still-1.jpg",
       "assets/tmdb-movie-1294189-still-2.jpg"
@@ -2103,7 +2106,7 @@
       "tmdb": "https://www.themoviedb.org/movie/1294189?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt13611778/",
       "release": "https://www.imdb.com/title/tt13611778/releaseinfo/",
-      "poster": "https://images.metahub.space/poster/medium/tt13611778/img",
+      "poster": "https://st.kp.yandex.net/images/film_big/9147477.jpg",
       "gallery": [
         "https://i.ytimg.com/vi/aHrMFtt40_Q/sd1.jpg",
         "https://i.ytimg.com/vi/aHrMFtt40_Q/sd2.jpg"
@@ -2126,7 +2129,7 @@
     ],
     "studios": [],
     "description": "Американка корейского происхождения тайком от семьи едет в Сеул, чтобы побороться за место в новой поп-группе.",
-    "poster": "assets/tmdb-movie-1517333-poster.jpg",
+    "poster": "assets/tmdb-movie-1517333-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1517333-still-1.jpg",
       "assets/tmdb-movie-1517333-still-2.jpg"
@@ -2140,7 +2143,7 @@
       "tmdb": "https://www.themoviedb.org/movie/1517333?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt8992304/",
       "release": "https://www.kpopthedebut.com/",
-      "poster": "https://live.metahub.space/poster/medium/tt8992304/img",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNWQ3MTQxMjEtZmM1NC00MDRiLTkxMmQtODAyODRlMjliNDBhXkEyXkFqcGc@._V1_.jpg",
       "gallery": [
         "https://i.ytimg.com/vi/7gD0HseFe4s/sd1.jpg",
         "https://i.ytimg.com/vi/7gD0HseFe4s/sd2.jpg"
@@ -2164,7 +2167,7 @@
     ],
     "studios": [],
     "description": "После убийства главы лондонской преступной династии её наследник пытается удержать власть, пока соперники делят город.",
-    "poster": "assets/tmdb-tv-85021-s1-poster.jpg",
+    "poster": "assets/tmdb-tv-85021-s1-poster.webp",
     "gallery": [
       "assets/tmdb-tv-85021-s1-still-1.jpg",
       "assets/tmdb-tv-85021-s1-still-2.jpg"
@@ -2255,7 +2258,7 @@
     ],
     "studios": [],
     "description": "На ярмарке Art Basel в Майами отчаявшаяся галеристка пытается выдать мёртвого человека за произведение искусства.",
-    "poster": "assets/tmdb-movie-1379537-poster.jpg",
+    "poster": "assets/tmdb-movie-1379537-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1379537-still-1.jpg",
       "assets/tmdb-movie-1379537-still-2.jpg"
@@ -2269,7 +2272,7 @@
       "tmdb": "https://www.themoviedb.org/movie/1379537?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt34382912/",
       "release": "https://www.imdb.com/title/tt34382912/releaseinfo/",
-      "poster": "https://images.metahub.space/poster/medium/tt34382912/img",
+      "poster": "https://images.metahub.space/poster/original/tt34382912/img",
       "gallery": [
         "https://i.ytimg.com/vi/2ZW9QDB_PHA/sd1.jpg",
         "https://i.ytimg.com/vi/2ZW9QDB_PHA/sd2.jpg"
@@ -2293,7 +2296,7 @@
     ],
     "studios": [],
     "description": "Двое сводных братьев после гибели отца встречаются на Гавайях и вместе расследуют его убийство.",
-    "poster": "assets/tmdb-movie-1168190-poster.jpg",
+    "poster": "assets/tmdb-movie-1168190-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1168190-still-1.jpg",
       "assets/tmdb-movie-1168190-still-2.jpg"
@@ -2307,7 +2310,7 @@
       "tmdb": "https://www.themoviedb.org/movie/1168190?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt33046197/",
       "release": "https://www.imdb.com/title/tt33046197/releaseinfo/",
-      "poster": "https://images.metahub.space/poster/medium/tt33046197/img",
+      "poster": "https://images.metahub.space/poster/original/tt33046197/img",
       "gallery": [
         "https://i.ytimg.com/vi/v8R0xDczERo/sd1.jpg",
         "https://i.ytimg.com/vi/v8R0xDczERo/sd2.jpg"
@@ -2321,17 +2324,17 @@
     "statusAddedAt": "2026-12-04T21:54:40.390Z"
   },
   {
-    "id": "tmdb-tv-331979-s1",
+    "id": "tmdb-tv-248334-s1",
     "title": "Наваждение",
     "type": "series",
     "genres": [
-      "Криминал",
+      "Драма",
       "Детектив",
-      "Драма"
+      "Фэнтези"
     ],
     "studios": [],
     "description": "Художник получает заказ написать портрет загадочной женщины и постепенно узнаёт историю её необычной жизни.",
-    "poster": "assets/tmdb-tv-331979-s1-poster.jpg",
+    "poster": "assets/tmdb-tv-248334-s1-poster.webp",
     "gallery": [
       "assets/tmdb-tv-331979-s1-still-1.jpg",
       "assets/tmdb-tv-331979-s1-still-2.jpg"
@@ -2342,15 +2345,16 @@
     "status": "waiting",
     "trailer": "https://www.youtube.com/watch?v=ENfs5tpbL5g",
     "sources": {
-      "tmdb": "https://www.themoviedb.org/tv/331979/season/1?language=ru-RU",
-      "imdb": "https://www.imdb.com/title/tt39749747/",
-      "release": "https://www.youtube.com/watch?v=ENfs5tpbL5g",
-      "poster": "https://live.metahub.space/poster/medium/tt39749747/img",
+      "tmdb": "https://www.themoviedb.org/tv/248334/season/1?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt39028237/",
+      "release": "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/11/24/suzy-kim-seonhos-portraits-of-delusion-premiere-date-announcement-1152",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZmZiMTc5NzAtM2M3MC00ZTUwLWE2YzItZjZlZjQ1NzkxODIzXkEyXkFqcGc@._V1_.jpg",
       "gallery": [
         "https://i.ytimg.com/vi/ENfs5tpbL5g/sd1.jpg",
         "https://i.ytimg.com/vi/ENfs5tpbL5g/sd2.jpg"
       ],
-      "seasons": "https://www.themoviedb.org/tv/331979/seasons"
+      "seasons": "https://www.themoviedb.org/tv/248334/seasons",
+      "official": "https://www.disneyplus.com/en-as/browse/entity-7b13be11-573f-4704-81ea-645c91c6ccae"
     },
     "platforms": [
       "Disney+"
@@ -2365,33 +2369,48 @@
         "episodes": [
           {
             "number": 1,
-            "date": "2026-09-24",
-            "title": "The Ghoul at Nasao"
+            "date": "2027-01-06",
+            "title": "Серия 1"
           },
           {
             "number": 2,
-            "date": "2026-09-24",
-            "title": "A Murder Suspect"
+            "date": "2027-01-06",
+            "title": "Серия 2"
           },
           {
             "number": 3,
-            "date": "2026-09-24",
-            "title": "An Unclosed Case"
+            "date": "2027-01-06",
+            "title": "Серия 3"
           },
           {
             "number": 4,
-            "date": "2026-09-24",
-            "title": "The Second Murderer"
+            "date": "2027-01-06",
+            "title": "Серия 4"
           },
           {
             "number": 5,
-            "date": "2026-09-24",
-            "title": "Something Buried"
+            "date": "2027-01-13",
+            "title": "Серия 5"
           },
           {
             "number": 6,
-            "date": "2026-09-24",
-            "title": "The Murderer’s Secret"
+            "date": "2027-01-13",
+            "title": "Серия 6"
+          },
+          {
+            "number": 7,
+            "date": "2027-01-13",
+            "title": "Серия 7"
+          },
+          {
+            "number": 8,
+            "date": "2027-01-20",
+            "title": "Серия 8"
+          },
+          {
+            "number": 9,
+            "date": "2027-01-20",
+            "title": "Серия 9"
           }
         ]
       }
@@ -2409,7 +2428,7 @@
     ],
     "studios": [],
     "description": "После военной катастрофы на Тасмании женщина ищет пропавшего мужа среди оживающих мертвецов.",
-    "poster": "assets/tmdb-movie-1198984-poster.jpg",
+    "poster": "assets/tmdb-movie-1198984-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1198984-still-1.jpg",
       "assets/tmdb-movie-1198984-still-2.jpg"
@@ -2423,7 +2442,7 @@
       "tmdb": "https://www.themoviedb.org/movie/1198984?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt29713093/",
       "release": "https://www.imdb.com/title/tt29713093/releaseinfo/",
-      "poster": "https://images.metahub.space/poster/medium/tt29713093/img",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNzQwZDIzMWEtZDNkOS00ODI5LWI1YmYtNDU3MTM0NWQ0MDVmXkEyXkFqcGc@._V1_.jpg",
       "gallery": [
         "https://i.ytimg.com/vi/iE-W-wEJJqw/sd1.jpg",
         "https://i.ytimg.com/vi/iE-W-wEJJqw/sd2.jpg"
@@ -2445,7 +2464,7 @@
     ],
     "studios": [],
     "description": "Мэттью Макконахи и Вуди Харрельсон играют версии самих себя. Давняя семейная тайна заставляет друзей задуматься, не братья ли они.",
-    "poster": "assets/tmdb-tv-250203-s1-poster.jpg",
+    "poster": "assets/tmdb-tv-250203-s1-poster.webp",
     "gallery": [
       "assets/tmdb-tv-250203-s1-still-1.jpg",
       "assets/tmdb-tv-250203-s1-still-2.jpg"
@@ -2532,7 +2551,7 @@
     ],
     "studios": [],
     "description": "Виолончелист Алекс возвращается в Лос-Анджелес после двадцати лет странствий, и музыка вновь меняет его жизнь.",
-    "poster": "assets/tmdb-movie-1452168-poster.jpg",
+    "poster": "assets/tmdb-movie-1452168-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1452168-still-1.jpg",
       "assets/tmdb-movie-1452168-still-2.jpg"
@@ -2546,7 +2565,7 @@
       "tmdb": "https://www.themoviedb.org/movie/1452168?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt36415529/",
       "release": "https://press.searchlightpictures.com/behemoth",
-      "poster": "https://live.metahub.space/poster/medium/tt36415529/img",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMDMzOGVkMDktZDg3Zi00MDk2LWJjN2QtZjdmMTg3NDE0YjdlXkEyXkFqcGc@._V1_.jpg",
       "gallery": [
         "https://i.ytimg.com/vi/I6tMFYT9s7E/sd1.jpg",
         "https://i.ytimg.com/vi/I6tMFYT9s7E/sd2.jpg"
@@ -2570,7 +2589,7 @@
     ],
     "studios": [],
     "description": "Двое агентов расследуют череду смертей, связанных с болезнью, которая сначала делает человека красивее.",
-    "poster": "assets/tmdb-tv-273160-s1-poster.jpg",
+    "poster": "assets/tmdb-tv-273160-s1-poster.webp",
     "gallery": [
       "assets/tmdb-tv-273160-s1-still-1.jpg",
       "assets/tmdb-tv-273160-s1-still-2.jpg"
@@ -2673,7 +2692,7 @@
     ],
     "studios": [],
     "description": "Когда волшебный мешок Санты крадут, он обращается за помощью к бывшему вору из своего списка непослушных.",
-    "poster": "assets/tmdb-movie-1137888-poster.jpg",
+    "poster": "assets/tmdb-movie-1137888-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1137888-still-1.jpg",
       "assets/tmdb-movie-1137888-still-2.jpg"
@@ -2687,7 +2706,7 @@
       "tmdb": "https://www.themoviedb.org/movie/1137888?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt16995302/",
       "release": "https://www.imdb.com/title/tt16995302/releaseinfo/",
-      "poster": "https://images.metahub.space/poster/medium/tt16995302/img",
+      "poster": "https://images.metahub.space/poster/original/tt16995302/img",
       "gallery": [
         "https://i.ytimg.com/vi/PEVkJHLq4rQ/sd1.jpg",
         "https://i.ytimg.com/vi/PEVkJHLq4rQ/sd2.jpg"
@@ -2710,7 +2729,7 @@
     ],
     "studios": [],
     "description": "Альпинистка отправляется в австралийскую глушь, где встреча с незнакомцем превращает её поход в борьбу за выживание.",
-    "poster": "assets/tmdb-movie-1318447-poster.jpg",
+    "poster": "assets/tmdb-movie-1318447-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1318447-still-1.jpg",
       "assets/tmdb-movie-1318447-still-2.jpg"
@@ -2724,7 +2743,7 @@
       "tmdb": "https://www.themoviedb.org/movie/1318447?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt16431404/",
       "release": "https://www.imdb.com/title/tt16431404/releaseinfo/",
-      "poster": "https://images.metahub.space/poster/medium/tt16431404/img",
+      "poster": "https://images.metahub.space/poster/original/tt16431404/img",
       "gallery": [
         "https://i.ytimg.com/vi/kgv8jf_8dm0/sd1.jpg",
         "https://i.ytimg.com/vi/kgv8jf_8dm0/sd2.jpg"
@@ -2748,7 +2767,7 @@
     ],
     "studios": [],
     "description": "Спустя двадцать лет после встречи с инопланетянином Пити снова видит своего старого друга и пытается понять, зачем тот вернулся.",
-    "poster": "assets/tmdb-movie-1518204-poster.jpg",
+    "poster": "assets/tmdb-movie-1518204-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1518204-still-1.jpg",
       "assets/tmdb-movie-1518204-still-2.jpg"
@@ -2762,7 +2781,7 @@
       "tmdb": "https://www.themoviedb.org/movie/1518204?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt37675123/",
       "release": "https://www.imdb.com/title/tt37675123/releaseinfo/",
-      "poster": "https://images.metahub.space/poster/medium/tt37675123/img",
+      "poster": "https://images.metahub.space/poster/original/tt37675123/img",
       "gallery": [
         "https://i.ytimg.com/vi/P8G5Y25W3eA/sd1.jpg",
         "https://i.ytimg.com/vi/P8G5Y25W3eA/sd2.jpg"
@@ -2786,7 +2805,7 @@
     ],
     "studios": [],
     "description": "Трое астронавтов переживают аварийный вход в атмосферу, но их капсула начинает тонуть в океане.",
-    "poster": "assets/tmdb-movie-1198746-poster.jpg",
+    "poster": "assets/tmdb-movie-1198746-poster.webp",
     "gallery": [
       "assets/tmdb-movie-1198746-still-1.jpg",
       "assets/tmdb-movie-1198746-still-2.jpg"
@@ -2800,7 +2819,7 @@
       "tmdb": "https://www.themoviedb.org/movie/1198746?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt29634374/",
       "release": "https://okko.tv/media/news/russkij-trejler-filma-nad-bezdnoj-sdelaj-glubokij-vdoh",
-      "poster": "https://live.metahub.space/poster/medium/tt29634374/img",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTY2YmRjMTUtZjczYS00MTNlLWIzYjEtNDljMjUzNjhiOTFiXkEyXkFqcGc@._V1_.jpg",
       "gallery": [
         "https://i.ytimg.com/vi/uO4wsV7HEUY/sd1.jpg",
         "https://i.ytimg.com/vi/uO4wsV7HEUY/sd2.jpg"
