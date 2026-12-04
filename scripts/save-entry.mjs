@@ -48,6 +48,18 @@ try {
   const now = new Date();
   const localDate = new Date(now.getTime() - now.getTimezoneOffset() * 60000).toISOString().slice(0,10);
   entry.addedDate = existing ? existing.addedDate : localDate;
+  if (!existing || existing.status !== entry.status) {
+    // A waiting card already entered the releases list on its premiere day.
+    if (existing?.status === 'waiting' && entry.status === 'available' &&
+        existing.releaseDate && existing.releaseDate <= localDate) {
+      const previous = existing.statusAddedAt ?? (existing.addedDate + 'T00:00:00');
+      entry.statusAddedAt = new Date(Math.max(Date.parse(previous), Date.parse(existing.releaseDate + 'T00:00:00'))).toISOString();
+    } else {
+      entry.statusAddedAt = now.toISOString();
+    }
+  } else {
+    entry.statusAddedAt = existing.statusAddedAt;
+  }
   if (ix < 0) entries.unshift(entry); else entries[ix] = entry;
   await writeFile(temp, JSON.stringify(entries, null, 2) + '\n', {flag:'wx'});
   await rename(temp,file);

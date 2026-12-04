@@ -181,8 +181,25 @@ function setupPageSort(select, choices, currentPage, feed, refresh) {
     }
   });
 }
+function listAddedTime(item) {
+  if (Object.hasOwn(markActions, state.list)) {
+    const stamp = markTime(item.id, state.list);
+    const time = /^\d{4}-\d{2}-\d{2}T/.test(stamp) ? Date.parse(stamp) : NaN;
+    return Number.isFinite(time) ? time : -Infinity;
+  }
+  const added = Date.parse(item.statusAddedAt ?? (item.addedDate + 'T00:00:00'));
+  if (state.list === 'available' && item.status === 'waiting') {
+    return Math.max(added, Date.parse(item.releaseDate + 'T00:00:00'));
+  }
+  return added;
+}
 function compare(a, b) {
   let sort = sortChoices[state.list];
+  if (sort === 'list-added-new') {
+    const first = listAddedTime(a);
+    const second = listAddedTime(b);
+    return first === second ? 0 : first > second ? -1 : 1;
+  }
   if (sort === 'russian-first' || sort === 'foreign-first') {
     const first = sort === 'russian-first' ? 'russian' : 'foreign';
     const rank = origin => origin == null ? 2 : Number(origin !== first);
@@ -1064,7 +1081,7 @@ function reflectSort() {
   const sort = el('sort');
   sort.value = sortChoices[state.list];
   const width = sort.selectedOptions[0].textContent.length * 8.25 + 32;
-  sort.style.setProperty('--sort-width', Math.min(236, width) + 'px');
+  sort.style.setProperty('--sort-width', width + 'px');
 }
 let lastSavedFeed;
 function saveTabView(view) {
