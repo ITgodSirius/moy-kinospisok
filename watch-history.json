@@ -1224,6 +1224,48 @@
       "kind": "reaction",
       "value": "like",
       "markedAt": "2026-12-04T21:46:30.408Z"
+    },
+    {
+      "card": "tmdb-tv-131142-s1",
+      "kind": "favorite",
+      "value": true,
+      "markedAt": "2026-12-04T23:46:00.784Z"
+    },
+    {
+      "card": "tmdb-movie-2105",
+      "kind": "favorite",
+      "value": true,
+      "markedAt": "2026-12-04T23:46:00.784Z"
+    },
+    {
+      "card": "tmdb-movie-2770",
+      "kind": "favorite",
+      "value": true,
+      "markedAt": "2026-12-04T23:46:00.784Z"
+    },
+    {
+      "card": "tmdb-movie-8273",
+      "kind": "favorite",
+      "value": true,
+      "markedAt": "2026-12-04T23:46:00.784Z"
+    },
+    {
+      "card": "tmdb-movie-71552",
+      "kind": "favorite",
+      "value": true,
+      "markedAt": "2026-12-04T23:46:00.784Z"
+    },
+    {
+      "card": "tmdb-movie-1077782",
+      "kind": "watched",
+      "value": true,
+      "markedAt": "2026-12-04T23:46:00.784Z"
+    },
+    {
+      "card": "tmdb-movie-615777",
+      "kind": "watched",
+      "value": true,
+      "markedAt": "2026-12-04T23:46:00.784Z"
     }
   ],
   "removed": [
