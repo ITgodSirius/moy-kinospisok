@@ -1134,16 +1134,11 @@
       "kind": "watched",
       "value": true,
       "markedAt": "2026-12-02T09:58:20.579Z"
-    },
-    {
-      "card": "tmdb-movie-1568060",
-      "kind": "watched",
-      "value": true,
-      "markedAt": "2026-12-04T21:43:56.491Z"
     }
   ],
   "removed": [
     "tmdb-movie-1568060/favorite",
+    "tmdb-movie-1568060/watched",
     "tmdb-movie-1700884/watching",
     "tmdb-tv-254630-s1/favorite",
     "tmdb-tv-94605-s2/favorite"
