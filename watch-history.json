@@ -1308,6 +1308,12 @@
       "kind": "favorite",
       "value": true,
       "markedAt": "2026-12-17T20:12:05.527Z"
+    },
+    {
+      "card": "tmdb-movie-107",
+      "kind": "favorite",
+      "value": true,
+      "markedAt": "2026-12-17T20:12:09.827Z"
     }
   ],
   "removed": [
