@@ -1100,12 +1100,6 @@
       "markedAt": "2026-12-02T09:56:00.947Z"
     },
     {
-      "card": "tmdb-movie-1300968",
-      "kind": "watching",
-      "value": true,
-      "markedAt": "2026-12-02T09:56:06.930Z"
-    },
-    {
       "card": "tmdb-movie-1286656",
       "kind": "watching",
       "value": true,
@@ -1305,6 +1299,7 @@
     }
   ],
   "removed": [
+    "tmdb-movie-1300968/watching",
     "tmdb-movie-1568060/favorite",
     "tmdb-movie-1568060/watched",
     "tmdb-movie-1700884/watching",
