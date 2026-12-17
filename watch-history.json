@@ -1302,6 +1302,12 @@
       "kind": "watched",
       "value": true,
       "markedAt": "2026-12-17T19:58:58.729Z"
+    },
+    {
+      "card": "tmdb-movie-100",
+      "kind": "favorite",
+      "value": true,
+      "markedAt": "2026-12-17T20:12:05.527Z"
     }
   ],
   "removed": [
