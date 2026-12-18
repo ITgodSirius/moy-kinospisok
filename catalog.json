@@ -1,5 +1,1050 @@
 [
   {
+    "id": "tmdb-movie-1692422",
+    "title": "Наблюдатель",
+    "type": "movie",
+    "genres": [
+      "Триллер",
+      "Драма",
+      "Детектив"
+    ],
+    "studios": [
+      "Yellow Pill Films",
+      "Featuristic Films"
+    ],
+    "description": "Лондонский фотограф Майлз замечает на своих снимках незнакомку, которая, похоже, сама следит за ним.",
+    "poster": "assets/tmdb-movie-1692422-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1692422-still-1.jpg",
+      "assets/tmdb-movie-1692422-still-2.jpg"
+    ],
+    "releaseDate": "2026-12-18",
+    "rating": 6.8,
+    "ratingSource": "IMDb",
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=SAhwKKe6M98",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1692422?language=ru-RU",
+      "release": "https://www.fandango.com/the-watcher-2026-248928/movie-overview",
+      "poster": "https://media2.firstshowing.net/firstshowing/img18/thewatcherpostermainbigimg59.jpg",
+      "gallery": [
+        "https://i.ytimg.com/vi/SAhwKKe6M98/sd2.jpg",
+        "https://i.ytimg.com/vi/SAhwKKe6M98/sd3.jpg"
+      ],
+      "imdb": "https://www.imdb.com/title/tt39480279/"
+    },
+    "platforms": [],
+    "origin": "foreign",
+    "addedDate": "2026-12-18",
+    "statusAddedAt": "2026-12-18T10:45:37.968Z"
+  },
+  {
+    "id": "tmdb-tv-290825-s1",
+    "title": "Особо опасен",
+    "type": "series",
+    "genres": [
+      "Триллер",
+      "Драма",
+      "Криминал"
+    ],
+    "studios": [
+      "New Pictures",
+      "Observatory Pictures"
+    ],
+    "description": "После предательства криминальный босс Феликс Кармайкл попадает в тюрьму и планирует побег, чтобы вернуть власть.",
+    "poster": "assets/tmdb-tv-290825-s1-poster.jpg",
+    "gallery": [
+      "assets/tmdb-tv-290825-s1-still-1.jpg",
+      "assets/tmdb-tv-290825-s1-still-2.jpg"
+    ],
+    "releaseDate": "2027-01-06",
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=70C764ig6I8",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/tv/290825/season/1?language=ru-RU",
+      "release": "https://www.apple.com/tv-pr/news/2026/12/apple-tv-debuts-trailer-for-new-crime-drama-the-wanted-man/",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/656/1642325.jpg",
+      "gallery": [
+        "https://i.ytimg.com/vi/70C764ig6I8/sd1.jpg",
+        "https://i.ytimg.com/vi/70C764ig6I8/sd2.jpg"
+      ],
+      "imdb": "https://www.imdb.com/title/tt36842987/",
+      "seasons": "https://www.themoviedb.org/tv/290825/seasons"
+    },
+    "platforms": [
+      "Apple TV"
+    ],
+    "origin": "foreign",
+    "season": 1,
+    "seasons": [
+      {
+        "number": 1,
+        "releaseDate": "2027-01-06",
+        "episodes": [
+          {
+            "number": 1,
+            "date": "2027-01-06",
+            "title": "Серия 1"
+          },
+          {
+            "number": 2,
+            "date": "2027-01-06",
+            "title": "Серия 2"
+          },
+          {
+            "number": 3,
+            "date": "2027-01-13",
+            "title": "Серия 3"
+          },
+          {
+            "number": 4,
+            "date": "2027-01-20",
+            "title": "Серия 4"
+          },
+          {
+            "number": 5,
+            "date": "2027-01-27",
+            "title": "Серия 5"
+          },
+          {
+            "number": 6,
+            "date": "2027-02-03",
+            "title": "Серия 6"
+          },
+          {
+            "number": 7,
+            "date": "2027-02-10",
+            "title": "Серия 7"
+          },
+          {
+            "number": 8,
+            "date": "2027-02-17",
+            "title": "Серия 8"
+          }
+        ]
+      }
+    ],
+    "addedDate": "2026-12-18",
+    "statusAddedAt": "2026-12-18T10:45:37.936Z"
+  },
+  {
+    "id": "tmdb-tv-259878-s1",
+    "title": "Восход корпорации Vought",
+    "type": "series",
+    "genres": [
+      "Фантастика",
+      "Детектив"
+    ],
+    "studios": [
+      "Sony Pictures Television",
+      "Amazon MGM Studios"
+    ],
+    "description": "В Америке 1950-х Солдатик и Штормфронт оказываются связаны с расследованием убийства, которое раскрывает историю корпорации Vought.",
+    "poster": "assets/tmdb-tv-259878-s1-poster.jpg",
+    "gallery": [
+      "assets/tmdb-tv-259878-s1-still-1.jpg",
+      "assets/tmdb-tv-259878-s1-still-2.jpg"
+    ],
+    "releaseDate": "2027-03-03",
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=TAGL8r0Ywic",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/tv/259878/season/1?language=ru-RU",
+      "release": "https://www.aboutamazon.com/news/entertainment/the-boys-vought-rising-prime-video",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/655/1639712.jpg",
+      "gallery": [
+        "https://i.ytimg.com/vi/TAGL8r0Ywic/sd1.jpg",
+        "https://i.ytimg.com/vi/TAGL8r0Ywic/sd3.jpg"
+      ],
+      "imdb": "https://www.imdb.com/title/tt33041431/",
+      "seasons": "https://www.themoviedb.org/tv/259878/seasons"
+    },
+    "platforms": [
+      "Prime Video"
+    ],
+    "origin": "foreign",
+    "season": 1,
+    "seasons": [
+      {
+        "number": 1,
+        "releaseDate": "2027-03-03",
+        "episodes": [
+          {
+            "number": 1,
+            "date": "2027-03-03",
+            "title": "Серия 1"
+          }
+        ]
+      }
+    ],
+    "addedDate": "2026-12-18",
+    "statusAddedAt": "2026-12-18T10:45:37.904Z"
+  },
+  {
+    "id": "tmdb-tv-262788-s1",
+    "title": "То место",
+    "type": "series",
+    "genres": [
+      "Триллер",
+      "Драма"
+    ],
+    "studios": [
+      "A24"
+    ],
+    "description": "Нейрохирург Лу и её муж подозревают, что она причастна к гибели ребёнка в ДТП. Попытка восстановить события той ночи раскрывает семейные тайны.",
+    "poster": "assets/tmdb-tv-262788-s1-poster.jpg",
+    "gallery": [
+      "assets/tmdb-tv-262788-s1-still-1.jpg",
+      "assets/tmdb-tv-262788-s1-still-2.jpg"
+    ],
+    "releaseDate": "2027-01-13",
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=lMbQtxjkk5w",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/tv/262788/season/1?language=ru-RU",
+      "release": "https://press.hulu.com/shows/the-spot/",
+      "poster": "https://live.metahub.space/poster/large/tt33270279/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/lMbQtxjkk5w/sd1.jpg",
+        "https://i.ytimg.com/vi/lMbQtxjkk5w/sd3.jpg"
+      ],
+      "imdb": "https://www.imdb.com/title/tt33270279/",
+      "seasons": "https://www.themoviedb.org/tv/262788/seasons"
+    },
+    "platforms": [
+      "Hulu",
+      "Disney+"
+    ],
+    "origin": "foreign",
+    "season": 1,
+    "seasons": [
+      {
+        "number": 1,
+        "releaseDate": "2027-01-13",
+        "episodes": [
+          {
+            "number": 1,
+            "date": "2027-01-13",
+            "title": "Серия 1"
+          },
+          {
+            "number": 2,
+            "date": "2027-01-20",
+            "title": "Серия 2"
+          },
+          {
+            "number": 3,
+            "date": "2027-01-27",
+            "title": "Серия 3"
+          },
+          {
+            "number": 4,
+            "date": "2027-02-03",
+            "title": "Серия 4"
+          },
+          {
+            "number": 5,
+            "date": "2027-02-10",
+            "title": "Серия 5"
+          },
+          {
+            "number": 6,
+            "date": "2027-02-17",
+            "title": "Серия 6"
+          },
+          {
+            "number": 7,
+            "date": "2027-02-24",
+            "title": "Серия 7"
+          },
+          {
+            "number": 8,
+            "date": "2027-03-03",
+            "title": "Серия 8"
+          }
+        ]
+      }
+    ],
+    "addedDate": "2026-12-18",
+    "statusAddedAt": "2026-12-18T10:45:37.872Z"
+  },
+  {
+    "id": "tmdb-movie-1306322",
+    "title": "Новые космические яйца",
+    "type": "movie",
+    "genres": [
+      "Комедия",
+      "Фантастика",
+      "Приключения"
+    ],
+    "studios": [
+      "Amazon MGM Studios"
+    ],
+    "description": "Спустя сорок лет после событий первой части новое поколение героев пытается найти Одинокую Звезду и защитить галактику от вернувшейся угрозы.",
+    "poster": "assets/tmdb-movie-1306322-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1306322-still-1.jpg",
+      "assets/tmdb-movie-1306322-still-2.jpg"
+    ],
+    "releaseDate": "2027-04-23",
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=ykEF7XkoZUY",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1306322?language=ru-RU",
+      "release": "https://www.aboutamazon.com/news/entertainment/spaceballs-2-sequel-amazon-mgm-studios",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNTE1ODYyNjEtYTU3MC00MDNlLWFlNTktNWIwNjM3ODQyYmU1XkEyXkFqcGc@._V1_.jpg",
+      "gallery": [
+        "https://i.ytimg.com/vi/ykEF7XkoZUY/sd2.jpg",
+        "https://i.ytimg.com/vi/ykEF7XkoZUY/sd3.jpg"
+      ],
+      "imdb": "https://www.imdb.com/title/tt32659463/"
+    },
+    "platforms": [],
+    "origin": "foreign",
+    "addedDate": "2026-12-18",
+    "statusAddedAt": "2026-12-18T10:45:37.840Z"
+  },
+  {
+    "id": "tmdb-movie-1401586",
+    "title": "Соник в кино 4",
+    "type": "movie",
+    "genres": [
+      "Приключения",
+      "Фантастика",
+      "Семейный"
+    ],
+    "studios": [
+      "Paramount Pictures",
+      "SEGA"
+    ],
+    "description": "Эми предупреждает Соника о возвращении Роботника. Друзья отправляются в путешествие во времени, чтобы остановить его и Метал Соника.",
+    "poster": "assets/tmdb-movie-1401586-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1401586-still-1.jpg",
+      "assets/tmdb-movie-1401586-still-2.jpg"
+    ],
+    "releaseDate": "2027-03-19",
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=lbnbHkpQRPw",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1401586?language=ru-RU",
+      "release": "https://www.paramount.com/movies/sonic-hedgehog-4",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNDhjMGU1ZmEtYTlkNC00MGU0LWI1OTktYWUxMDg1YjJiMzQxXkEyXkFqcGc@._V1_.jpg",
+      "gallery": [
+        "https://i.ytimg.com/vi/lbnbHkpQRPw/sd1.jpg",
+        "https://i.ytimg.com/vi/lbnbHkpQRPw/sd2.jpg"
+      ],
+      "imdb": "https://www.imdb.com/title/tt16744566/"
+    },
+    "platforms": [],
+    "origin": "foreign",
+    "addedDate": "2026-12-18",
+    "statusAddedAt": "2026-12-18T10:45:37.809Z"
+  },
+  {
+    "id": "tmdb-tv-261579-s2",
+    "title": "Секретный уровень",
+    "type": "series",
+    "genres": [
+      "Мультфильм",
+      "Фантастика",
+      "Приключения"
+    ],
+    "studios": [
+      "Blur Studio",
+      "Amazon MGM Studios"
+    ],
+    "description": "Во втором сезоне анимационной антологии появятся новые истории по мотивам видеоигр, среди которых Halo, Warcraft и Slay the Spire. Премьера заявлена на лето 2027 года.",
+    "poster": "assets/tmdb-tv-261579-s2-poster.jpg",
+    "gallery": [
+      "assets/tmdb-tv-261579-s2-still-1.jpg",
+      "assets/tmdb-tv-261579-s2-still-2.jpg"
+    ],
+    "releaseDate": null,
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=qGTQS8epr0M",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/tv/261579/season/2?language=ru-RU",
+      "release": "https://www.gamespress.com/Prime-Video-Unveils-Secret-Level-Season-Two-at-The-Game-Awards",
+      "poster": "https://images.metahub.space/poster/large/tt33204697/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/qGTQS8epr0M/sd2.jpg",
+        "https://i.ytimg.com/vi/qGTQS8epr0M/sd3.jpg"
+      ],
+      "imdb": "https://www.imdb.com/title/tt33204697/",
+      "seasons": "https://www.themoviedb.org/tv/261579/seasons"
+    },
+    "platforms": [
+      "Prime Video"
+    ],
+    "origin": "foreign",
+    "season": 2,
+    "seasons": [
+      {
+        "number": 2,
+        "releaseDate": null,
+        "episodes": []
+      }
+    ],
+    "addedDate": "2026-12-18",
+    "statusAddedAt": "2026-12-18T10:45:37.777Z"
+  },
+  {
+    "id": "tmdb-tv-225180-s2",
+    "title": "Голубоглазый самурай",
+    "type": "series",
+    "genres": [
+      "Мультфильм",
+      "Боевик",
+      "Приключения"
+    ],
+    "studios": [
+      "Blue Spirit"
+    ],
+    "description": "Мидзу продолжает поиски в Лондоне, а в Японии напряжение растёт с приходом нового сёгуна.",
+    "poster": "assets/tmdb-tv-225180-s2-poster.jpg",
+    "gallery": [
+      "assets/tmdb-tv-225180-s2-still-1.jpg",
+      "assets/tmdb-tv-225180-s2-still-2.jpg"
+    ],
+    "releaseDate": "2027-01-19",
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=Df5mZO-EC20",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/tv/225180/season/2?language=ru-RU",
+      "release": "https://www.netflix.com/tudum/articles/blue-eye-samurai-season-2-release-date",
+      "poster": "https://i.ytimg.com/vi/Df5mZO-EC20/maxresdefault.jpg",
+      "gallery": [
+        "https://i.ytimg.com/vi/Df5mZO-EC20/sd2.jpg",
+        "https://i.ytimg.com/vi/Df5mZO-EC20/sd3.jpg"
+      ],
+      "imdb": "https://www.imdb.com/title/tt13309742/",
+      "posterNote": "Промокадр указанного сезона",
+      "seasons": "https://www.themoviedb.org/tv/225180/seasons"
+    },
+    "platforms": [
+      "Netflix"
+    ],
+    "origin": "foreign",
+    "season": 2,
+    "seasons": [
+      {
+        "number": 2,
+        "releaseDate": "2027-01-19",
+        "episodes": [
+          {
+            "number": 1,
+            "date": "2027-01-19",
+            "title": "Серия 1"
+          },
+          {
+            "number": 2,
+            "date": "2027-01-19",
+            "title": "Серия 2"
+          },
+          {
+            "number": 3,
+            "date": "2027-01-19",
+            "title": "Серия 3"
+          },
+          {
+            "number": 4,
+            "date": "2027-01-19",
+            "title": "Серия 4"
+          },
+          {
+            "number": 5,
+            "date": "2027-01-19",
+            "title": "Серия 5"
+          },
+          {
+            "number": 6,
+            "date": "2027-01-19",
+            "title": "Серия 6"
+          }
+        ]
+      }
+    ],
+    "addedDate": "2026-12-18",
+    "statusAddedAt": "2026-12-18T10:45:37.745Z"
+  },
+  {
+    "id": "tmdb-movie-1290379",
+    "title": "Дом у дороги 2",
+    "type": "movie",
+    "genres": [
+      "Боевик",
+      "Триллер"
+    ],
+    "studios": [
+      "Amazon MGM Studios"
+    ],
+    "description": "Далтон отправляется на поиски бывшего наставника и оказывается втянут в подпольный бойцовский турнир.",
+    "poster": "assets/tmdb-movie-1290379-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1290379-still-1.jpg",
+      "assets/tmdb-movie-1290379-still-2.jpg"
+    ],
+    "releaseDate": "2027-03-31",
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=TdtTf-A-GFY",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1290379?language=ru-RU",
+      "release": "https://www.youtube.com/watch?v=TdtTf-A-GFY",
+      "poster": "https://live.metahub.space/poster/large/tt32367444/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/TdtTf-A-GFY/sd2.jpg",
+        "https://i.ytimg.com/vi/TdtTf-A-GFY/sd3.jpg"
+      ],
+      "imdb": "https://www.imdb.com/title/tt32367444/"
+    },
+    "platforms": [
+      "Prime Video"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-18",
+    "statusAddedAt": "2026-12-18T10:45:37.714Z"
+  },
+  {
+    "id": "tmdb-movie-940009",
+    "title": "Рэй Ганн",
+    "type": "movie",
+    "genres": [
+      "Мультфильм",
+      "Фантастика",
+      "Детектив"
+    ],
+    "studios": [
+      "Skydance Animation"
+    ],
+    "description": "В ретрофутуристической Метропии сыщик Рэй Ганн расследует убийство, связанное с инопланетянами и звездой по имени Венера Нова.",
+    "poster": "assets/tmdb-movie-940009-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-940009-still-1.jpg",
+      "assets/tmdb-movie-940009-still-2.jpg"
+    ],
+    "releaseDate": "2026-12-18",
+    "rating": null,
+    "ratingSource": null,
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=VL-xjzQFWsY",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/940009?language=ru-RU",
+      "release": "https://www.youtube.com/watch?v=VL-xjzQFWsY",
+      "poster": "https://images.metahub.space/poster/original/tt18270542/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/VL-xjzQFWsY/sd1.jpg",
+        "https://i.ytimg.com/vi/VL-xjzQFWsY/sd3.jpg"
+      ],
+      "imdb": "https://www.imdb.com/title/tt18270542/"
+    },
+    "platforms": [
+      "Netflix"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-18",
+    "statusAddedAt": "2026-12-18T10:45:37.682Z"
+  },
+  {
+    "id": "tmdb-tv-215528-s1",
+    "title": "Нейромант",
+    "type": "series",
+    "genres": [
+      "Фантастика",
+      "Триллер"
+    ],
+    "studios": [
+      "Skydance Television",
+      "Anonymous Content"
+    ],
+    "description": "Хакер Кейс и наёмница Молли берутся за ограбление влиятельной корпорации и выходят на след её секретов.",
+    "poster": "assets/tmdb-tv-215528-s1-poster.jpg",
+    "gallery": [
+      "assets/tmdb-tv-215528-s1-still-1.jpg",
+      "assets/tmdb-tv-215528-s1-still-2.jpg"
+    ],
+    "releaseDate": "2027-01-22",
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=jH0_d4i72WQ",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/tv/215528/season/1?language=ru-RU",
+      "release": "https://www.apple.com/tv-pr/originals/neuromancer/",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/633/1584736.jpg",
+      "gallery": [
+        "https://i.ytimg.com/vi/jH0_d4i72WQ/sd1.jpg",
+        "https://i.ytimg.com/vi/jH0_d4i72WQ/sd2.jpg"
+      ],
+      "imdb": "https://www.imdb.com/title/tt31512174/",
+      "seasons": "https://www.themoviedb.org/tv/215528/seasons"
+    },
+    "platforms": [
+      "Apple TV"
+    ],
+    "origin": "foreign",
+    "season": 1,
+    "seasons": [
+      {
+        "number": 1,
+        "releaseDate": "2027-01-22",
+        "episodes": [
+          {
+            "number": 1,
+            "date": "2027-01-22",
+            "title": "Серия 1"
+          },
+          {
+            "number": 2,
+            "date": "2027-01-22",
+            "title": "Серия 2"
+          },
+          {
+            "number": 3,
+            "date": "2027-01-29",
+            "title": "Серия 3"
+          },
+          {
+            "number": 4,
+            "date": "2027-02-05",
+            "title": "Серия 4"
+          },
+          {
+            "number": 5,
+            "date": "2027-02-12",
+            "title": "Серия 5"
+          },
+          {
+            "number": 6,
+            "date": "2027-02-19",
+            "title": "Серия 6"
+          },
+          {
+            "number": 7,
+            "date": "2027-02-26",
+            "title": "Серия 7"
+          },
+          {
+            "number": 8,
+            "date": "2027-03-05",
+            "title": "Серия 8"
+          },
+          {
+            "number": 9,
+            "date": "2027-03-12",
+            "title": "Серия 9"
+          },
+          {
+            "number": 10,
+            "date": "2027-03-19",
+            "title": "Серия 10"
+          }
+        ]
+      }
+    ],
+    "addedDate": "2026-12-18",
+    "statusAddedAt": "2026-12-18T10:45:37.651Z"
+  },
+  {
+    "id": "tmdb-tv-224372-s2",
+    "title": "Рыцарь Семи Королевств",
+    "type": "series",
+    "genres": [
+      "Фэнтези",
+      "Драма",
+      "Приключения"
+    ],
+    "studios": [
+      "HBO"
+    ],
+    "description": "Дунк и Эгг поступают на службу к лорду Юстасу Осгрею и оказываются втянуты в конфликт с его соседкой, леди Роанной Веббер.",
+    "poster": "assets/tmdb-tv-224372-s2-poster.jpg",
+    "gallery": [
+      "assets/tmdb-tv-224372-s2-still-1.jpg",
+      "assets/tmdb-tv-224372-s2-still-2.jpg"
+    ],
+    "releaseDate": "2027-02-21",
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=FO7n-DOtRaQ",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/tv/224372/season/2?language=ru-RU",
+      "release": "https://www.hbomaxlapress.com/pdf/3143/en",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/657/1644167.jpg",
+      "gallery": [
+        "https://i.ytimg.com/vi/FO7n-DOtRaQ/sd2.jpg",
+        "https://i.ytimg.com/vi/FO7n-DOtRaQ/sd3.jpg"
+      ],
+      "imdb": "https://www.imdb.com/title/tt27497448/",
+      "seasons": "https://www.themoviedb.org/tv/224372/seasons"
+    },
+    "platforms": [
+      "HBO Max"
+    ],
+    "origin": "foreign",
+    "season": 2,
+    "seasons": [
+      {
+        "number": 1,
+        "releaseDate": "2026-01-18",
+        "episodes": [
+          {
+            "number": 1,
+            "date": "2026-01-18",
+            "title": "The Hedge Knight"
+          },
+          {
+            "number": 2,
+            "date": "2026-01-25",
+            "title": "Hard Salt Beef"
+          },
+          {
+            "number": 3,
+            "date": "2026-02-01",
+            "title": "The Squire"
+          },
+          {
+            "number": 4,
+            "date": "2026-02-06",
+            "title": "Seven"
+          },
+          {
+            "number": 5,
+            "date": "2026-02-15",
+            "title": "In the Name of the Mother"
+          },
+          {
+            "number": 6,
+            "date": "2026-02-22",
+            "title": "The Morrow"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "releaseDate": "2027-02-21",
+        "episodes": [
+          {
+            "number": 1,
+            "date": "2027-02-21",
+            "title": "Серия 1"
+          },
+          {
+            "number": 2,
+            "date": "2027-02-28",
+            "title": "Серия 2"
+          },
+          {
+            "number": 3,
+            "date": "2027-03-07",
+            "title": "Серия 3"
+          },
+          {
+            "number": 4,
+            "date": "2027-03-14",
+            "title": "Серия 4"
+          },
+          {
+            "number": 5,
+            "date": "2027-03-21",
+            "title": "Серия 5"
+          },
+          {
+            "number": 6,
+            "date": "2027-03-28",
+            "title": "Серия 6"
+          }
+        ]
+      }
+    ],
+    "addedDate": "2026-12-18",
+    "statusAddedAt": "2026-12-18T10:45:37.620Z"
+  },
+  {
+    "id": "tmdb-tv-290720-s1",
+    "title": "Последнее дело Холмса",
+    "type": "series",
+    "genres": [
+      "Детектив",
+      "Драма"
+    ],
+    "studios": [],
+    "description": "В 1959 году шторм отрезает маленький отель от внешнего мира. После гибели постоялицы расследование начинает актёр, когда-то сыгравший Шерлока Холмса.",
+    "poster": "assets/tmdb-tv-290720-s1-poster.jpg",
+    "gallery": [
+      "assets/tmdb-tv-290720-s1-still-1.jpg",
+      "assets/tmdb-tv-290720-s1-still-2.jpg"
+    ],
+    "releaseDate": "2026-09-25",
+    "rating": null,
+    "ratingSource": null,
+    "status": "available",
+    "trailer": "https://www.youtube.com/watch?v=sdH4ZSkr8Mk",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/tv/290720/season/1?language=ru-RU",
+      "release": "https://about.netflix.com/es_es/news/netflix-reveals-the-trailer-for-the-final-problem",
+      "poster": "https://www.netflix.com/kz-ru/title/81731510",
+      "gallery": [
+        "https://i.ytimg.com/vi/sdH4ZSkr8Mk/sd1.jpg",
+        "https://i.ytimg.com/vi/sdH4ZSkr8Mk/maxresdefault.jpg"
+      ],
+      "imdb": "https://www.imdb.com/title/tt36832679/",
+      "posterNote": "Русскоязычный постер из предоставленной папки",
+      "seasons": "https://www.themoviedb.org/tv/290720/seasons"
+    },
+    "platforms": [
+      "Netflix"
+    ],
+    "origin": "foreign",
+    "season": 1,
+    "seasons": [
+      {
+        "number": 1,
+        "releaseDate": "2026-09-25",
+        "episodes": [
+          {
+            "number": 1,
+            "date": "2026-09-25",
+            "title": "Episodio 1"
+          },
+          {
+            "number": 2,
+            "date": "2026-09-25",
+            "title": "Episodio 2"
+          },
+          {
+            "number": 3,
+            "date": "2026-09-25",
+            "title": "Episodio 3"
+          },
+          {
+            "number": 4,
+            "date": "2026-09-25",
+            "title": "Episodio 4"
+          }
+        ]
+      }
+    ],
+    "addedDate": "2026-12-18",
+    "statusAddedAt": "2026-12-18T10:45:37.589Z"
+  },
+  {
+    "id": "tmdb-movie-1481160",
+    "title": "Битва за 84-й",
+    "type": "movie",
+    "genres": [
+      "Драма",
+      "Спорт"
+    ],
+    "studios": [],
+    "description": "После гибели американской сборной по боксу тренеру предстоит собрать новую команду к Олимпиаде 1984 года.",
+    "poster": "assets/tmdb-movie-1481160-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1481160-still-1.jpg",
+      "assets/tmdb-movie-1481160-still-2.jpg"
+    ],
+    "releaseDate": "2027-02-19",
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=iB5QV7QWHrM",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1481160?language=ru-RU",
+      "release": "https://www.netflix.com/tudum/articles/fight-for-84-release-date-cast-news",
+      "poster": "https://live.metahub.space/poster/large/tt36958269/img",
+      "gallery": [
+        "https://i.ytimg.com/vi/iB5QV7QWHrM/sd1.jpg",
+        "https://i.ytimg.com/vi/iB5QV7QWHrM/sd3.jpg"
+      ],
+      "imdb": "https://www.imdb.com/title/tt36958269/"
+    },
+    "platforms": [
+      "Netflix"
+    ],
+    "origin": "foreign",
+    "addedDate": "2026-12-18",
+    "statusAddedAt": "2026-12-18T10:45:37.557Z"
+  },
+  {
+    "id": "tmdb-tv-106379-s3",
+    "title": "Фоллаут",
+    "type": "series",
+    "genres": [
+      "Фантастика",
+      "Боевик",
+      "Приключения"
+    ],
+    "studios": [
+      "Amazon MGM Studios",
+      "Kilter Films"
+    ],
+    "description": "Люси, Гуль и Максимус продолжают путь по Пустошам. В тизере третьего сезона появляется робот Либерти Прайм. Премьера заявлена на лето 2027 года.",
+    "poster": "assets/tmdb-tv-106379-s3-poster.jpg",
+    "gallery": [
+      "assets/tmdb-tv-106379-s3-still-1.jpg",
+      "assets/tmdb-tv-106379-s3-still-2.jpg"
+    ],
+    "releaseDate": null,
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=qw-dMjc7qKw",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/tv/106379/season/3?language=ru-RU",
+      "release": "https://www.aboutamazon.com/news/entertainment/fallout-season-2-season-3-prime-video",
+      "poster": "https://assets.aboutamazon.com/dims4/default/658b665/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F2e%2F88%2Fb6793c6e4ed98d30edad22e533f5%2Ffallout-s3-hero.jpg",
+      "gallery": [
+        "https://i.ytimg.com/vi/qw-dMjc7qKw/sd2.jpg",
+        "https://i.ytimg.com/vi/qw-dMjc7qKw/sd3.jpg"
+      ],
+      "imdb": "https://www.imdb.com/title/tt12637874/",
+      "posterNote": "Промокадр указанного сезона",
+      "seasons": "https://www.themoviedb.org/tv/106379/seasons"
+    },
+    "platforms": [
+      "Prime Video"
+    ],
+    "origin": "foreign",
+    "season": 3,
+    "seasons": [
+      {
+        "number": 3,
+        "releaseDate": null,
+        "episodes": []
+      }
+    ],
+    "addedDate": "2026-12-18",
+    "statusAddedAt": "2026-12-18T10:45:37.526Z"
+  },
+  {
+    "id": "tmdb-movie-1517127",
+    "title": "Дрифтер",
+    "type": "movie",
+    "genres": [
+      "Боевик",
+      "Драма",
+      "Спорт"
+    ],
+    "studios": [],
+    "description": "Одинокий работник гоночной трассы получает шанс выступить в соревнованиях по дрифту. Фильм показали на TIFF 12 сентября 2026 года, дата широкого релиза уточняется.",
+    "poster": "assets/tmdb-movie-1517127-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1517127-still-1.jpg",
+      "assets/tmdb-movie-1517127-still-2.jpg"
+    ],
+    "releaseDate": null,
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=z8RljOVwFPY",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1517127?language=ru-RU",
+      "release": "https://www.driftermovie.com/",
+      "poster": "https://i.imgur.com/3kfgbMI.jpeg",
+      "gallery": [
+        "https://i.ytimg.com/vi/z8RljOVwFPY/sd2.jpg",
+        "https://i.ytimg.com/vi/z8RljOVwFPY/sd3.jpg"
+      ],
+      "imdb": "https://www.imdb.com/title/tt36392223/"
+    },
+    "platforms": [],
+    "origin": "foreign",
+    "addedDate": "2026-12-18",
+    "statusAddedAt": "2026-12-18T10:45:37.495Z"
+  },
+  {
+    "id": "tmdb-movie-1458319",
+    "title": "Как приручить дракона 2",
+    "type": "movie",
+    "genres": [
+      "Фэнтези",
+      "Приключения",
+      "Семейный"
+    ],
+    "studios": [
+      "Universal Pictures",
+      "DreamWorks Animation"
+    ],
+    "description": "Иккинг и Беззубик открывают новые земли и сталкиваются с охотником, который хочет подчинить себе драконов. Игровое продолжение фильма 2025 года.",
+    "poster": "assets/tmdb-movie-1458319-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1458319-still-1.jpg",
+      "assets/tmdb-movie-1458319-still-2.jpg"
+    ],
+    "releaseDate": "2027-05-21",
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=M34P44nuRRc",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1458319?language=ru-RU",
+      "release": "https://www.dreamworks.com/how-to-train-your-dragon",
+      "poster": "https://st.kp.yandex.net/images/film_big/7581663.jpg",
+      "gallery": [
+        "https://i.ytimg.com/vi/M34P44nuRRc/sd1.jpg",
+        "https://i.ytimg.com/vi/M34P44nuRRc/sd3.jpg"
+      ],
+      "imdb": "https://www.imdb.com/title/tt36416299/"
+    },
+    "platforms": [],
+    "origin": "foreign",
+    "addedDate": "2026-12-18",
+    "statusAddedAt": "2026-12-18T10:45:37.464Z"
+  },
+  {
+    "id": "tmdb-movie-1762119",
+    "title": "Камбэк. В лето",
+    "type": "movie",
+    "genres": [
+      "Драма",
+      "Приключения"
+    ],
+    "studios": [],
+    "description": "Друзья отправляются в дорогу, чтобы помочь Даше попасть на концерт Андрея Губина. По пути к ним присоединяется загадочный Блайнд.",
+    "poster": "assets/tmdb-movie-1762119-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1762119-still-1.jpg",
+      "assets/tmdb-movie-1762119-still-2.jpg"
+    ],
+    "releaseDate": "2026-12-18",
+    "rating": null,
+    "ratingSource": null,
+    "status": "available",
+    "trailer": "https://rutube.ru/video/454e92e32b376e9c063b37d08fd11514/",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1762119?language=ru-RU",
+      "release": "https://www.kinopoisk.ru/film/13894392/",
+      "poster": "https://st.kp.yandex.net/images/film_big/13894392.jpg",
+      "gallery": [
+        "https://i.ytimg.com/vi/J0jz94E8igQ/sd1.jpg",
+        "https://pic.rtbcdn.ru/video/2026-12-04/cf/8b/cf8b06f0ffc4581890806630d4c8c91f.jpg"
+      ]
+    },
+    "platforms": [
+      "Кинопоиск"
+    ],
+    "origin": "russian",
+    "addedDate": "2026-12-18",
+    "statusAddedAt": "2026-12-18T10:45:37.426Z"
+  },
+  {
     "id": "tmdb-movie-1280115",
     "title": "Путь мальчика-воина",
     "type": "movie",
@@ -291,11 +1336,11 @@
     "rating": null,
     "ratingSource": null,
     "status": "waiting",
-    "trailer": "https://www.youtube.com/watch?v=ngJNVurxa7Y",
+    "trailer": "https://www.youtube.com/watch?v=HY0dKZDirtg",
     "sources": {
       "tmdb": "https://www.themoviedb.org/movie/911916?language=ru-RU",
       "imdb": "https://www.imdb.com/title/tt16360004/",
-      "release": "https://www.youtube.com/watch?v=ngJNVurxa7Y",
+      "release": "https://www.sonypictures.jp/corp/press/2026-12-07",
       "poster": "https://m.media-amazon.com/images/M/MV5BYjkwOWViYzYtMDQzNi00N2U0LWIxYTktNWE2ZDYyM2FhN2M5XkEyXkFqcGc@._V1_.jpg",
       "gallery": [
         "https://i.ytimg.com/vi/ngJNVurxa7Y/sd1.jpg",
@@ -14066,8 +15111,39 @@
       },
       {
         "number": 2,
-        "releaseDate": null,
-        "episodes": []
+        "releaseDate": "2027-02-21",
+        "episodes": [
+          {
+            "number": 1,
+            "date": "2027-02-21",
+            "title": "Серия 1"
+          },
+          {
+            "number": 2,
+            "date": "2027-02-28",
+            "title": "Серия 2"
+          },
+          {
+            "number": 3,
+            "date": "2027-03-07",
+            "title": "Серия 3"
+          },
+          {
+            "number": 4,
+            "date": "2027-03-14",
+            "title": "Серия 4"
+          },
+          {
+            "number": 5,
+            "date": "2027-03-21",
+            "title": "Серия 5"
+          },
+          {
+            "number": 6,
+            "date": "2027-03-28",
+            "title": "Серия 6"
+          }
+        ]
       }
     ],
     "addedDate": "2026-11-23"
