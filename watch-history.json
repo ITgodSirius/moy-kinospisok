@@ -1314,6 +1314,12 @@
       "kind": "favorite",
       "value": true,
       "markedAt": "2026-12-17T20:12:09.827Z"
+    },
+    {
+      "card": "tmdb-tv-250670-s3",
+      "kind": "watching",
+      "value": true,
+      "markedAt": "2026-12-18T22:02:23.757Z"
     }
   ],
   "removed": [
