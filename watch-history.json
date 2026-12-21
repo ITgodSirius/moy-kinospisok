@@ -1320,6 +1320,12 @@
       "kind": "watching",
       "value": true,
       "markedAt": "2026-12-18T22:02:23.757Z"
+    },
+    {
+      "card": "tmdb-tv-250670-s3",
+      "kind": "watched",
+      "value": true,
+      "markedAt": "2026-12-21T08:57:36.091Z"
     }
   ],
   "removed": [
