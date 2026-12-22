@@ -1332,6 +1332,12 @@
       "kind": "watched",
       "value": true,
       "markedAt": "2026-12-22T11:08:38.840Z"
+    },
+    {
+      "card": "tmdb-tv-99737-s1",
+      "kind": "watched",
+      "value": true,
+      "markedAt": "2026-12-22T11:49:35.089Z"
     }
   ],
   "removed": [
