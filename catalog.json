@@ -1,5 +1,86 @@
 [
   {
+    "id": "tmdb-movie-1177369",
+    "title": "Легенда о Зельде",
+    "type": "movie",
+    "genres": [
+      "Фэнтези",
+      "Приключения",
+      "Боевик"
+    ],
+    "studios": [
+      "Nintendo",
+      "Columbia Pictures",
+      "Arad Productions"
+    ],
+    "description": "Линк и принцесса Зельда отправляются на поиски Трифорса, древней реликвии, которая может помочь им остановить Ганондорфа. Игровой фильм Уэса Болла по серии Nintendo.",
+    "poster": "assets/tmdb-movie-1177369-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1177369-still-1.jpg",
+      "assets/tmdb-movie-1177369-still-2.jpg"
+    ],
+    "releaseDate": "2027-04-30",
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=yW3DHx51x-o",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1177369?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt29873948/",
+      "release": "https://www.nintendo.com/us/movies/the-legend-of-zelda/",
+      "official": "https://www.nintendo.com/us/nintendo-direct/12-22-2026/",
+      "poster": "https://assets.nintendo.com/image/upload/321310/poster/MoviePoster",
+      "gallery": [
+        "https://assets.nintendo.com/image/upload/321310/feature/poster",
+        "https://i.ytimg.com/vi/yW3DHx51x-o/sd3.jpg"
+      ]
+    },
+    "platforms": [],
+    "origin": "foreign",
+    "addedDate": "2026-12-24",
+    "statusAddedAt": "2026-12-24T15:57:14.812Z"
+  },
+  {
+    "id": "tmdb-movie-1760068",
+    "title": "The Pretender",
+    "type": "movie",
+    "genres": [
+      "История",
+      "Драма",
+      "Военный"
+    ],
+    "studios": [
+      "Anthony-Hamilton Productions",
+      "OGK Pictures"
+    ],
+    "description": "Историческая короткометражка Оливера Гриффитса. В 1497 году Ричард Шрусберийский, заявивший права на английский престол, сталкивается с войском Генриха Тюдора. После фестивальной премьеры в Бирмингеме создатели планируют выпустить фильм в 2027 году.",
+    "poster": "assets/tmdb-movie-1760068-poster.jpg",
+    "gallery": [
+      "assets/tmdb-movie-1760068-still-1.jpg",
+      "assets/tmdb-movie-1760068-still-2.jpg"
+    ],
+    "releaseDate": null,
+    "rating": null,
+    "ratingSource": null,
+    "status": "waiting",
+    "trailer": "https://www.youtube.com/watch?v=r6lpQLVN2I0",
+    "sources": {
+      "tmdb": "https://www.themoviedb.org/movie/1760068?language=ru-RU",
+      "imdb": "https://www.imdb.com/title/tt39922963/",
+      "release": "https://www.youtube.com/watch?v=Yp8M-QDjuJw",
+      "official": "https://www.anthonyhamiltonproductions.com/post/the-pretender-celebrates-global-premiere-and-award-success-at-birmingham-film-festival",
+      "poster": "https://static.wixstatic.com/media/fed175_4a61f204e4a749cebe0797fc275fd47a~mv2.jpg",
+      "gallery": [
+        "https://i.ytimg.com/vi/r6lpQLVN2I0/sd2.jpg",
+        "https://i.ytimg.com/vi/r6lpQLVN2I0/sd3.jpg"
+      ]
+    },
+    "platforms": [],
+    "origin": "foreign",
+    "addedDate": "2026-12-24",
+    "statusAddedAt": "2026-12-24T15:57:14.777Z"
+  },
+  {
     "id": "tmdb-movie-1692422",
     "title": "Наблюдатель",
     "type": "movie",
