@@ -1350,6 +1350,12 @@
       "kind": "favorite",
       "value": true,
       "markedAt": "2026-12-26T22:18:11.322Z"
+    },
+    {
+      "card": "tmdb-movie-1185344",
+      "kind": "watched",
+      "value": true,
+      "markedAt": "2026-12-26T22:22:13.655Z"
     }
   ],
   "removed": [
