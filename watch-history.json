@@ -1356,6 +1356,12 @@
       "kind": "watched",
       "value": true,
       "markedAt": "2026-12-26T22:22:13.655Z"
+    },
+    {
+      "card": "tmdb-tv-60802-s1",
+      "kind": "watched",
+      "value": true,
+      "markedAt": "2026-12-26T22:22:17.138Z"
     }
   ],
   "removed": [
